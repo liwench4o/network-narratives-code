@@ -436,8 +436,7 @@ class PanelConfiguration extends React.PureComponent<PanelConfigurationProps, Pa
         );
         const bookmarkTreeData = convertToBookmarkTreeData(this.props.bookmarkWalkthroughData, terminology);
         const bookmarkExpandedKeys = this.state.bookmarkTreeExpandedKeys ?? getAllParentKeys(bookmarkTreeData);
-        const showBookmarks = this.state.tabKey === 'bookmark';
-        const exportButton = (
+        const bookmarkExportButton = this.state.tabKey === 'bookmark' && (
             <Popconfirm
                 placement="right"
                 title={
@@ -459,7 +458,7 @@ class PanelConfiguration extends React.PureComponent<PanelConfigurationProps, Pa
                     type="primary"
                     ghost={true}
                     id="btn-export"
-                    className={showBookmarks ? '!absolute top-0 right-0 z-10' : undefined}
+                    className="!absolute top-0 right-0 z-10"
                     size="small"
                     icon={<ExportOutlined className="relative !-top-0.5" />}>
                     Export
@@ -649,8 +648,7 @@ class PanelConfiguration extends React.PureComponent<PanelConfigurationProps, Pa
                                 activeKey={this.state.tabKey}
                                 onChange={this.outlineTreeTabCallback}
                                 type="card"
-                                size="small"
-                                tabBarExtraContent={showBookmarks ? null : exportButton}>
+                                size="small">
                                 <TabPane
                                     className="walkthrough-outline"
                                     tab={
@@ -688,7 +686,7 @@ class PanelConfiguration extends React.PureComponent<PanelConfigurationProps, Pa
                                     <div
                                         id="bookmark-svg"
                                         className="relative overflow-auto h-[calc(100vh-96px-192px-258px)]">
-                                        {showBookmarks && exportButton}
+                                        {bookmarkExportButton}
                                         <Tree
                                             showLine={{ showLeafIcon: false }}
                                             switcherIcon={<DownOutlined className="relative !-top-0.5" />}

@@ -1958,11 +1958,6 @@ class App extends React.Component<AppProps, AppState> {
                         intro: 'The progress of the tour will be show here',
                     },
                     {
-                        title: 'Export your tour',
-                        element: document.querySelector('#btn-export') as Element,
-                        intro: 'You may click this button to export your customized tour.',
-                    },
-                    {
                         title: 'Edit your tour',
                         element: document.querySelector('#btn-walkthrough-edit') as Element,
                         intro: 'You may click this button to edit the current tour.',
@@ -1980,9 +1975,9 @@ class App extends React.Component<AppProps, AppState> {
                         intro: 'You can switch slides by clicking the previous/next buttons.',
                     },
                     {
-                        title: 'Bookmark interested slides',
+                        title: 'Bookmark a slide',
                         element: document.querySelector('#btn-star') as Element,
-                        intro: 'You may bookmark the current slide by clicking this button. The bookmarked slides will be stored in the "Bookmarks" tab on the left tour outline panel.',
+                        intro: 'Click to bookmark the current slide. Open the Bookmarks tab on the left to review your saved slides or export them as JSON.',
                     },
                     {
                         title: instruction('Reset node selection'),

@@ -39,9 +39,11 @@ cp -n .env.example .env.local
 ```
 
 Set `MAPBOX_TOKEN` in `.env.local` to a public token beginning with `pk.`. The
-optional `MAPBOX_STYLE` defaults to `mapbox://styles/mapbox/light-v10`. Follow
-[Mapbox's URL restrictions](https://docs.mapbox.com/accounts/guides/tokens/#url-restrictions)
-and allow `localhost` for local development and preview. Use a separate token
+optional `MAPBOX_STYLE` defaults to `mapbox://styles/mapbox/light-v10`.
+For a [URL-restricted token](https://docs.mapbox.com/accounts/guides/tokens/#url-restrictions),
+allow `http://localhost:8090/` for `npm start` and `http://localhost:8080/`
+for `npm run preview`. Open those URLs in the browser. Mapbox does not accept
+IP addresses such as `127.0.0.1` in the allowed list. Use a separate token
 restricted to `https://networknarratives.github.io/` for the hosted demo.
 
 Webpack reads only these two settings from `.env.local`. Shell and CI values

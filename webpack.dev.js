@@ -8,7 +8,7 @@ module.exports = merge(common, {
     devtool: 'inline-source-map',
     devServer: {
         open: process.env.OPEN_BROWSER !== 'false',
-        host: '127.0.0.1',
+        host: 'localhost',
         static: [
             {
                 directory: path.join(__dirname, 'dist'),

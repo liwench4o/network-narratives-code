@@ -19,7 +19,7 @@
         "format": "prettier --write .",
         "format:check": "prettier --check .",
         "offline": "http-server dist",
-        "preview": "http-server dist -a 127.0.0.1 -p 8080 -c-1",
+        "preview": "http-server dist -a localhost -p 8080 -c-1",
         "lint": "npm run lint:check",
         "clean": "rm -rf node_modules",
         "test": "vitest",

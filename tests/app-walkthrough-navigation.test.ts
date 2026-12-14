@@ -1,4 +1,3 @@
-import type React from 'react';
 import { elements } from './helpers/elements';
 import { renderToStaticMarkup } from 'react-dom/server';
 import FileSaver from 'file-saver';
@@ -935,7 +934,7 @@ describe('Netherlands tour navigation', () => {
         expect(app.state.totalSlideNumber).toBe(0);
     });
 
-    it('exports the expanded route in order and bookmarks only the selected alternative', async () => {
+    it('keeps the expanded route in order and offers Export only inside Bookmarks', async () => {
         const app = makeApp('possible-paths-between-two-nodes');
         app.handleNodeSelectionChange(['0363', '0014'], 'click');
         app.componentDidUpdate();
@@ -946,15 +945,13 @@ describe('Netherlands tour navigation', () => {
         app.handleSelectedSlideChange('alternative-path-2');
         app.handleStarButtonClick();
         const panel = panelFor(app);
-        const readExport = async (container: React.ReactNode) => {
-            const confirmation = elements(container).find((el) => el.type === Popconfirm)!;
-            expect(confirmation.props.children.props.id).toBe('btn-export');
-            confirmation.props.onConfirm();
-            const file = vi.mocked(FileSaver.saveAs).mock.calls.at(-1)![0] as Blob;
-            return JSON.parse(await file.text()) as Walkthrough;
+        const expectNoOutlineExport = () => {
+            const tabs = panelTabs(panel);
+            expect(tabs.props.tabBarExtraContent).toBeFalsy();
+            expect(elements(tabs).some((el) => el.props.id === 'btn-export')).toBe(false);
         };
-        const full = await readExport(panelTabs(panel).props.tabBarExtraContent);
-        expect(full.name).toBe('custom');
+        expectNoOutlineExport();
+        const full = app.getCurrentWalkthrough();
         expect(slideNames(full.children[0].children)).toEqual([
             'node-a-summary',
             'node-b-summary',
@@ -969,12 +966,18 @@ describe('Netherlands tour navigation', () => {
         panelTabs(panel).props.onChange('bookmark');
         const bookmarks = panelTabs(panel);
         expect(bookmarks.props.tabBarExtraContent).toBeFalsy();
-        const saved = await readExport(elements(bookmarks).find((el) => el.props.id === 'bookmark-svg'));
-        expect(vi.mocked(FileSaver.saveAs).mock.calls.at(-1)![1]).toBe('bookmarked.json');
+        const container = elements(bookmarks).find((el) => el.props.id === 'bookmark-svg');
+        const confirmation = elements(container).find((el) => el.type === Popconfirm)!;
+        expect(confirmation.props.children.props.id).toBe('btn-export');
+        confirmation.props.onConfirm();
+        const [file, filename] = vi.mocked(FileSaver.saveAs).mock.calls.at(-1)!;
+        expect(filename).toBe('bookmarked.json');
+        const saved = JSON.parse(await (file as Blob).text()) as Walkthrough;
+        expect(saved.name).toBe('custom');
         expect(slideNames(saved.children[0].children)).toEqual(['alternative-path-2']);
         panelTabs(panel).props.onChange('default');
-        expect(elements(panelTabs(panel)).some((el) => el.props.id === 'btn-export')).toBe(false);
-        expect(await readExport(panelTabs(panel).props.tabBarExtraContent)).toEqual(full);
+        expectNoOutlineExport();
+        expect(app.getCurrentWalkthrough()).toEqual(full);
         expect(app.state.walkthroughSourceData).toEqual(tour('possible-paths-between-two-nodes'));
     });
 
