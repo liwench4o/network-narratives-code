@@ -1,0 +1,9 @@
+{
+    "gzipLevel": 6,
+    "baseline": {
+        "date": "2026-12-13",
+        "method": "Root production build measured with node scripts/check-release.mjs --json. Sum each unique HTML entry JS/CSS file at gzip level 6. Budgets are ceil(baseline * 1.10).",
+        "initialGzipBytes": { "index": 438043, "tours": 153994 }
+    },
+    "maxInitialGzipBytes": { "index": 481848, "tours": 169394 }
+}

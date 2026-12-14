@@ -1,0 +1,45 @@
+#configuration .ant-card-body {
+    padding: 0;
+}
+
+#configuration .ant-tabs-nav {
+    margin-bottom: 8px;
+}
+
+#configuration .ant-col > .ant-space-vertical {
+    width: 100%;
+    min-width: 0;
+}
+
+#configuration .ant-btn-primary:not(.ant-btn-background-ghost):not(:disabled) {
+    color: #fff;
+    background: #1890ff;
+}
+
+/* Keep every unselected tour consistent on hover; the checked tour keeps its existing style. */
+#walkthrough-select .ant-radio-button-wrapper:not(.ant-radio-button-wrapper-checked):hover {
+    background: #e6f4ff;
+    border-color: #91d5ff;
+}
+
+/* Keep unavailable tours visually close to the original plain list style. */
+#walkthrough-select .ant-radio-button-wrapper-disabled {
+    color: rgba(0, 0, 0, 0.45);
+    background: transparent;
+    border-color: transparent;
+}
+
+#walkthrough-select .ant-radio-button-wrapper-disabled .ant-typography,
+#walkthrough-select .ant-radio-button-wrapper-disabled:hover .ant-typography {
+    color: rgba(0, 0, 0, 0.45) !important;
+}
+
+#walkthrough-select .ant-radio-button-wrapper-disabled:hover {
+    color: rgba(0, 0, 0, 0.45);
+    background: #e6f4ff;
+    border-color: #91d5ff;
+}
+
+#walkthrough-select .ant-radio-button-wrapper-disabled::before {
+    background-color: transparent;
+}

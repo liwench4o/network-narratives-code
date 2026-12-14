@@ -1,0 +1,489 @@
+Sender,Location_sender,Receiver,Location_recipient,Qualification,Date
+Hubert Antheaume,"St Nicolas, Nantes","Jacques Yvon, sr des Landes","Léogane, Ile St Domingue",Commerce,03/08/1673
+Marie Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Commerce,06/08/1675
+Marie Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Famille,06/08/1675
+Marie Boucher,"St Nicolas, Nantes",Roze Boucher,"St Nicolas, Nantes",Famille,15/09/1671
+Marie Boucher,Paris,Roze Boucher,"St Nicolas, Nantes",Commerce,15/09/1671
+Marie Boucher,Paris,Hubert Antheaume,Paris,Commerce,15/09/1671
+? Vallet,Ile St Domingue,? Bec de Fort,,Travail,01/01/1676
+? Vallet,Ile St Domingue,Joseph Labelle,"Léogane, Ile St Domingue",Commerce,01/01/1676
+? Vallet,Ile St Domingue,? Vallet,Ile Guadeloupe,Famille,01/01/1676
+? Vallet,Ile St Domingue,Joseph Vallet,Brest,Famille,01/01/1676
+? Vallet,Ile St Domingue,Jean Michel,,Commerce,01/01/1676
+? Vallet,Ile St Domingue,Jacques Allain,,Commerce,01/01/1676
+? Vallet,Ile St Domingue,Hubert Antheaume,"St Nicolas, Nantes",Commerce,01/01/1676
+? Vallet,Ile St Domingue,Guillaume Gray le jeune,,Finance,01/01/1676
+? Vallet,Ile St Domingue,Madeleine Gassau,La Rochelle,Finance,01/01/1676
+Madeleine Gassau,"St Nicolas, Nantes",Renexent Vanarsen,"St Nicolas, Nantes",Famille,01/01/1676
+Renée Maheur,St Eustache Paris,Marie Paulet,St Eustache Paris,Travail,12/06/1676
+Renée Maheur,St Eustache Paris,Isabelle Maheu,St Eustache Paris,Commerce,12/06/1676
+Renée Maheur,St Eustache Paris,Isabelle Maheu,St Eustache Paris,Famille,12/06/1676
+Marie Paulet,St Eustache Paris,Marie-Anne de Lamarche,St Eustache Paris,Famille,12/06/1676
+Renée Maheur,St Eustache Paris,Hubert Antheaume,Ile St Domingue,Commerce,12/06/1676
+Marie Paulet,St Eustache Paris,Marie-Anne de Lamarche,St Eustache Paris,Commerce,12/06/1676
+Marie Paulet,St Eustache Paris,Hubert Antheaume,Ile St Domingue,Commerce,12/06/1676
+Isabelle Maheu,St Eustache Paris,Hubert Antheaume,Ile St Domingue,Travail,12/06/1676
+Isabelle Maheu,St Eustache Paris,Georges Maheu,St Eustache Paris,Famille,12/06/1676
+Renée Maheur,St Eustache Paris,Georges Maheu,St Eustache Paris,Famille,12/06/1676
+Marie-Anne de Lamarche,St Eustache Paris,Hubert Antheaume,Ile St Domingue,Travail,12/06/1676
+Marie-Anne de Lamarche,St Eustache Paris,Pierre de Lamarche,St Eustache Paris,Famille,12/06/1676
+Pierre de Lamarche,St Eustache Paris,Marie Paulet,St Eustache Paris,Famille,12/06/1676
+Marie-Anne de Lamarche,St Eustache Paris,Michel Villette,"St Nicolas, Nantes",Travail,31/07/1676
+Marie-Anne de Lamarche,St Eustache Paris,Pierre de Lamarche,St Eustache Paris,Famille,31/07/1676
+Pierre de Lamarche,St Eustache Paris,Marie Paulet,St Eustache Paris,Famille,31/07/1676
+Marie Paulet,St Eustache Paris,Marie-Anne de Lamarche,St Eustache Paris,Famille,31/07/1676
+Michel Villette,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Commerce,31/07/1676
+Hubert Antheaume,"St Nicolas, Nantes","Jacques Yvon, sr des Landes","Léogane, Ile St Domingue",Commerce,31/07/1676
+Marie-Anne de Lamarche,"St Eustache, Paris","Jacques Yvon, sr des Landes","Léogane, Ile St Domingue",Travail,31/07/1676
+Robert Bussiere,Orléans,Christophe Provost,Orléans,Commerce,18/09/1676
+Christophe Provost,Orléans,Hubert Antheaume,"St Nicolas, Nantes",Commerce,18/09/1676
+Robert Bussière,Orléans,Hubert Antheaume,"St Nicolas, Nantes",Commerce,18/09/1676
+Robert Bussière,Orléans,Paul Bonneau,Orléans,Commerce,18/09/1676
+Christophe Provost,Orléans,Paul Bonneau,Orléans,Commerce,18/09/1676
+Hubert Antheaume,"St Nicolas, Nantes",Michel Villette,"St Nicolas, Nantes",Commerce,03/12/1676
+Hubert Antheaume,"St Nicolas, Nantes",Michel Villette,"St Nicolas, Nantes",Commerce,07/02/1681
+Hubert Antheaume,"St Nicolas, Nantes",Jacques Martin,"St Paul, Orléans",Commerce,24/03/1682
+Hubert Antheaume,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Famille,28/11/1685
+Hubert Antheaume,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Famille,02/09/1683
+Madeleine Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Famille,25/10/1689
+Madeleine Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Famille,25/10/1689
+Hubert Antheaume,"St Nicolas, Nantes",Louis Vassal,Paris,Commerce,25/10/1689
+Hubert Antheaume,"St Nicolas, Nantes",? Guillocheau,Nantes,Commerce,25/10/1689
+Madeleine Boucher,"St Nicolas, Nantes",? Guillocheau,Nantes,Commerce,25/10/1689
+Hubert Antheaume,"St Nicolas, Nantes",Roze Boucher,"St Nicolas, Nantes",Finance,26/12/1689
+Hubert Antheaume,"St Nicolas, Nantes","Jean Baptiste Boiset, sr de Favel",,Finance,20/12/1683
+Hubert Antheaume,"St Nicolas, Nantes",Madelaine Boucher,"St Nicolas, Nantes",Famille,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Roze Boucher,"St Nicolas, Nantes",Famille,31/12/1689
+Roze Boucher,"St Nicolas, Nantes",Madelaine Boucher,"St Nicolas, Nantes",Famille,31/12/1689
+Roze Boucher,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Famille,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Famille,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Veuve Boucher,Ile St Domingue,Finance,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Veuve Boucher,Ile St Domingue,Famille,31/12/1689
+Madeleine Boucher,"St Nicolas, Nantes",Veuve Boucher,Ile St Domingue,Famille,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Jean Gauret,Ile St Domingue,Commerce,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",? Lesergent,Ile St Domingue,Commerce,31/12/1689
+Jean Gauret,Ile St Domingue,? Lesergent,Ile St Domingue,Commerce,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Julienne ?,"St Nicolas, Nantes",Travail,31/12/1689
+Hubert Antheaume,"St Nicolas, Nantes",Eloy Antheaume,Paris,Famille,07/01/1690
+Hubert Antheaume,"St Nicolas, Nantes",Anne Vallet,Paris,Famille,07/01/1690
+Eloy Antheaume,Paris,Anne Vallet,Paris,Famille,07/01/1690
+Madeleine Boucher,"St Nicolas, Nantes",Eloy Antheaume,Paris,Finance,07/01/1690
+Hubert Antheaume,"St Nicolas, Nantes",Eloy Antheaume,Paris,Finance,07/01/1690
+Madeleine Boucher,"St Nicolas, Nantes",Eloy Antheaume,Paris,Famille,07/01/1690
+Madeleine Boucher,"St Nicolas, Nantes",François Bouchaud sr de la Foretterie,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",Jacques Souchay et Bouchaud,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? Gauvain,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? Belot,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? De la Maison Rouge Perrault,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? Bruneau,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",Claude Berthelot,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",Maximilien Lebreton,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? De Vonnes Lucas,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",René Budan,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",Jacques Danguy,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? Stalpart,St Sébastien,Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",? Montaudoin,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",François Bouchaud sr de la Foretterie,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? Souchay,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? Gauvain,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? Belot,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? De la Maison Rouge Perrault,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? Bruneau,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",Claude Berthelot,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",Maximilien Lebreton,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? De Vonnes Lucas,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",René Budan,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",Jacques Danguy,"St Nicolas, Nantes",Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? Stalpart,St Sébastien,Finance,06/06/1690
+Hubert Antheaume,"St Nicolas, Nantes",? Montaudoin,"St Nicolas, Nantes",Finance,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Famille,06/06/1690
+Madeleine Boucher,"St Nicolas, Nantes",Ancelme Beaugrand,Dunkerque,Travail,06/06/1690
+Jean Mersant,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Commerce,19/01/1692
+André Delaville sr de la Foucherie,"St Saturnin, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Famille,03/06/1692
+Marie Boucher,"St Nicolas, Nantes",François Truseau,Rhuys,Travail,13/12/1660
+Marie Boucher,"St Nicolas, Nantes",Bernard Gillabert,Bordeaux,Commerce,11/07/1662
+Bernard Gillabert,Bordeaux,Daniel de Vassal,Mornac sur Seudre,Travail,11/07/1662
+Bernard Gillabert,Bordeaux,Michel Tessier,Chastain en Saintonge,Travail,11/07/1662
+Bernard Gillabert,Bordeaux,Josué de Bargeau,Chastain en Saintonge,Travail,11/07/1662
+Marie Boucher,"St Nicolas, Nantes",Daniel de Vassal,Mornac sur Seudre,Travail,11/07/1662
+Marie Boucher,"St Nicolas, Nantes",Michel Tessier,Chastain en Saintonge,Travail,11/07/1662
+Marie Boucher,"St Nicolas, Nantes",Josué de Bargeau,Chastain en Saintonge,Travail,11/07/1662
+Marie Boucher,"St Nicolas, Nantes",Jean Boucher,Amsterdam,Famille,14/12/1663
+Cornelius Wils,Nantes,Jean Wills,Amsterdam,Famille,14/12/1663
+Cornelius Wils,Nantes,Jean Wills,Amsterdam,Famille,14/12/1663
+Marie Boucher,"St Nicolas, Nantes",Cornelius Wils,Nantes,Commerce,14/12/1663
+Jean Boucher,Amsterdam,Jean Wills,Amsterdam,Commerce,14/12/1663
+Anne Gallier,"St Nicolas, Nantes",Mathurin Marion,"St Nicolas, Nantes",Famille,01/02/1664
+Mathurin Marion,"St Nicolas, Nantes",Moyse Febvre,La Chaume,Travail,01/02/1664
+Cornelis Wils,,Thymen Van Schoonhoven,,Commerce,01/02/1664
+Wils et Van Schoonhoven Cie,,Pierre Guyonneau,,Finance,01/02/1664
+Wils et Van Schoonhoven Cie,,Pierre Guinebaud,,Finance,01/02/1664
+Pierre Guinebaud,,Euzebe de Loynes,Orléans,Commerce,01/02/1664
+Wils et Van Schoonhoven Cie,,Marie Boucher,"St Nicolas, Nantes",Finance,01/02/1664
+Marie Boucher,"St Nicolas, Nantes",Jean Baptiste Foucaud,Orléans,Commerce,01/02/1664
+Pierre Guyonneau,,Pierre Guinebaud,,Finance,01/02/1664
+Pierre Guyonneau,,Marie Boucher,"St Nicolas, Nantes",Finance,01/02/1664
+Pierre Guinebaud,,Marie Boucher,"St Nicolas, Nantes",Finance,01/02/1664
+Mathurin Marion,,Wils et Van Schoonhoven Cie,,Finance,01/02/1664
+Mathurin Marion,,Pierre Guyonneau,,Finance,01/02/1664
+Mathurin Marion,,Pierre Guinebaud,,Finance,01/02/1664
+Mathurin Marion,,Marie Boucher,"St Nicolas, Nantes",Finance,01/02/1664
+Anne Gallier,"St Nicolas, Nantes",Wils et Van Schoonhoven Cie,,Finance,01/02/1664
+Anne Gallier,"St Nicolas, Nantes",Pierre Guyonneau,,Finance,01/02/1664
+Anne Gallier,"St Nicolas, Nantes",Pierre Guinebaud,,Finance,01/02/1664
+Anne Gallier,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Finance,01/02/1664
+Marie Boucher,"St Nicolas, Nantes",Bernard Gillabert,Bordeaux,Commerce,09/04/1664
+Bernard Gillabert,Bordeaux,Pierre Goudin,Olonne,Travail,09/04/1664
+Bernard Gillabert,Bordeaux,Arnault de La Conforque,Bordeaux,Travail,09/04/1664
+Bernard Gillabert,Bordeaux,Jean Batau,Mesquer,Travail,09/04/1664
+Bernard Gillabert,Bordeaux,François Laragon,Le Pouliguen,Travail,09/04/1664
+Bernard Gillabert,Bordeaux,Daniel Caneret,Audierne,Travail,09/04/1664
+Marie Boucher,"St Nicolas, Nantes",Pierre Goudin,Olonne,Travail,09/04/1664
+Marie Boucher,"St Nicolas, Nantes",Arnault de La Conforque,Bordeaux,Travail,09/04/1664
+Marie Boucher,"St Nicolas, Nantes",Jean Batau,Mesquer,Travail,09/04/1664
+Marie Boucher,"St Nicolas, Nantes",François Laragon,Le Pouliguen,Travail,09/04/1664
+Marie Boucher,"St Nicolas, Nantes",Daniel Caneret,Audierne,Travail,09/04/1664
+Marie Boucher,"St Nicolas, Nantes",Jean Boucher,"St Nicolas, Nantes",Famille,12/08/1666
+Marie Boucher,"St Nicolas, Nantes",Jean Boucher,"St Nicolas, Nantes",Commerce,12/08/1666
+Marie Boucher,"St Nicolas, Nantes",Yves Le Fauché,Le Pouliguen,Travail,12/08/1666
+Marie Boucher,"St Nicolas, Nantes",? Grilleau Cie,,Finance,12/08/1666
+Marie Boucher,"St Nicolas, Nantes",Thomas Barnaval,,Finance,12/08/1666
+? Grilleau Cie,,Thomas Barnaval,,Finance,12/08/1666
+Marie Boucher,"St Nicolas, Nantes",Veuve Massuau et Fresneau,,Finance,25/08/1666
+Veuve Massuau,,? Fresneau,,Commerce,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",Jacques Souchay et Bouchaud,,Finance,25/08/1666
+Jacques Souchay,,? Bouchaud,,Commerce,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",Gabriel Michel,,Finance,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",Julien Gérard sr de Nays,,Finance,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",André Boussineau,,Finance,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",Claude Marion,,Finance,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",Jacob Van den ?,,Finance,25/08/1666
+Marie Boucher,"St Nicolas, Nantes",?,Orléans,Finance,25/08/1666
+? Jego sr Des Preaux,Le Croisic,Pierre Le Gruyer sr du Couhourdez,Le Croisic,Finance,31/08/1666
+Marie Boucher,"St Nicolas, Nantes",Pierre Le Gruyer sr du Couhourdez,Le Croisic,Finance,31/08/1666
+François Lestoubec,Le Croisic,Lorant Hubac,Brest,Finance,31/08/1666
+Lorant Hubac,Brest,Yvon Le Danteux,Le Croisic,Finance,31/08/1666
+Yvon Le Danteux,Le Croisic,? Jego sr Des Preaux,Le Croisic,Finance,31/08/1666
+Marie Boucher,"St Nicolas, Nantes",François Lestoubec,Le Croisic,Finance,31/08/1666
+Marie Boucher,"St Nicolas, Nantes",? Jego sr Des Preaux,Le Croisic,Finance,31/08/1666
+Marie Boucher,"St Nicolas, Nantes",Lorant Hubac,Brest,Finance,31/08/1666
+Marie Boucher,"St Nicolas, Nantes",Yvon Le Danteux,Le Croisic,Finance,31/08/1666
+Marie Boucher,"St Nicolas, Nantes",Michel Foucault,Orléans,Commerce,17/11/1666
+Marie Boucher,"St Nicolas, Nantes",Euzèbe Foucault,Orléans,Commerce,17/11/1666
+Michel Foucault,Orléans,Euzèbe Foucault,Orléans,Famille,17/11/1666
+Michel Foucault,Orléans,Euzèbe Foucault,Orléans,Commerce,17/11/1666
+Marie Boucher,"St Nicolas, Nantes",Nicolas de Gonnor,St Gilles sur Vie,Travail,17/11/1666
+Marie Boucher,"St Nicolas, Nantes",Pierre Bernard,Bourgneuf,Travail,28/09/1667
+Marie Boucher,"St Nicolas, Nantes",Jean Boucher,"Bouffay, Nantes",Famille,28/09/1667
+Jean Boucher,"Bouffay, Nantes",,,Finance,08/03/1667
+Jean Boucher,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Famille,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Commerce,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Euzèbe de Loynes,Orléans,Travail,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Euzèbe Foucault,Orléans,Travail,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Veuve Louis Le Vassor,Orléans,Travail,27/11/1667
+Euzèbe de Loynes,Orléans,Euzèbe Foucault,Orléans,Finance,27/11/1667
+Euzèbe de Loynes,Orléans,Veuve Louis Le Vassor,Orléans,Finance,27/11/1667
+Euzèbe Foucault,Orléans,Veuve Louis Le Vassor,Orléans,Finance,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Pierre Benasté,Bourgneuf,Travail,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Charles Pocquelin et Heron Cie,Lisbonne,Commerce,27/11/1667
+Charles Pocquelin,Lisbonne,? Heron,Lisbonne,Commerce,27/11/1667
+Jean Boucher,"St Nicolas, Nantes",Julien Forget,Nantes,Commerce,27/11/1667
+Catherine Lefebvre,Bourgneuf,"Elizabeth Monnier, dame de la Joffrairie",Bourgneuf,Commerce,28/04/1668
+"Elizabeth Monnier, dame de la Joffrairie",Bourgneuf,? de Loigné,,Finance,28/04/1668
+Catherine Lefebvre,Bourgneuf,? de Loigné,,Finance,28/04/1668
+Marie Boucher,"St Nicolas, Nantes",François Masson,,Commerce,01/05/1668
+"Elizabeth Monnier, dame de la Joffrairie",Bourgneuf,Marie Boucher,"St Nicolas, Nantes",Commerce,01/05/1668
+"Elizabeth Monnier, dame de la Joffrairie",Bourgneuf,"Julien Hubin, sr de la Joffrairie",Bourgneuf,Famille,01/05/1668
+Marie Boucher,"St Nicolas, Nantes",Charles Cassard,Nantes,Finance,22/07/1670
+Charles Cassard,Nantes,Robert Miron,Orléans,Finance,22/07/1670
+Robert Miron,Orléans,Denis Jaumier,,Finance,22/07/1670
+Denis Jaumier,,Charles Cassard,Nantes,Finance,22/07/1670
+Marie Boucher,"St Nicolas, Nantes",Robert Miron,Orléans,Finance,22/07/1670
+René Cisson,Nantes,Charles Cassard,Nantes,Finance,22/07/1670
+Jean Renou,Nantes,Charles Cassard,Nantes,Finance,22/07/1670
+Bonnaventure Dupé,Nantes,Charles Cassard,Nantes,Finance,22/07/1670
+Marie Boucher,"St Nicolas, Nantes",Jacques Boucher,"St Nicolas, Nantes",Famille,09/09/1670
+Marie Boucher,"St Nicolas, Nantes",Claude Courdon,"St Nicolas, Nantes",Commerce,09/09/1670
+Jacques Boucher,"St Nicolas, Nantes",Claude Courdon,"St Nicolas, Nantes",Commerce,09/09/1670
+Hervé Le Prince,Le Croisic,Jacques Boucher,"St Nicolas, Nantes",Travail,09/09/1670
+Hervé Le Prince,Le Croisic,Claude Courdon,"St Nicolas, Nantes",Travail,09/09/1670
+Hervé Le Prince,Le Croisic,Marie Boucher,"St Nicolas, Nantes",Travail,09/09/1670
+Marie Boucher,"St Nicolas, Nantes",Jacques Boucher,"St Nicolas, Nantes",Commerce,09/09/1670
+Hervé Le Prince,Le Croisic,Michel Yviquel,Le Croisic,Travail,09/09/1670
+Hubert Antheaume,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Famille,12/10/1670
+Hubert Antheaume,"St Nicolas, Nantes",Eloy Antheaume,"St Sulpice, Paris",Famille,12/10/1670
+Hubert Antheaume,"St Nicolas, Nantes",Claude Du Mesnil,"St Sulpice, Paris",Famille,12/10/1670
+Eloy Antheaume,"St Sulpice, Paris",Claude Du Mesnil,"St Sulpice, Paris",Famille,12/10/1670
+Hubert Antheaume,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Famille,12/10/1670
+Madeleine Boucher,"St Nicolas, Nantes",Jean Boucher,Ile St Christophe,Famille,12/10/1670
+Madeleine Boucher,"St Nicolas, Nantes",Françoise Seurat,Ile St Christophe,Famille,12/10/1670
+Jean Boucher,Ile St Christophe,Françoise Seurat,Ile St Christophe,Famille,12/10/1670
+Madeleine Boucher,"St Nicolas, Nantes",Marie Boucher,"St Nicolas, Nantes",Famille,12/10/1670
+Marie Boucher,"St Nicolas, Nantes",Jean Boucher,Ile St Christophe,Famille,12/10/1670
+Marie Boucher,"St Nicolas, Nantes",Jean Boucher,Ile St Christophe,Commerce,12/10/1670
+Jean Merceron sr de la Poitevinière,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Finance,12/10/1670
+Jean Merceron sr de la Poitevinière,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Commerce,12/10/1670
+Jacques Antheaume,Ile St Domingue,Hubert Antheaume,"St Nicolas, Nantes",Famille,12/06/1669
+Jacques Antheaume,Ile St Domingue,Hubert Antheaume,"St Nicolas, Nantes",Commerce,12/06/1669
+Jean Chesneau,Ancenis,Hubert Antheaume,"St Nicolas, Nantes",Travail,11/02/1671
+Jean Chesneau,Ancenis,Simon Chesneau,Ancenis,Famille,11/02/1671
+Jean Chesneau,Ancenis,Renée Leboisteux,Ancenis,Famille,11/02/1671
+Simon Chesneau,Ancenis,Renée Leboisteux,Ancenis,Famille,11/02/1671
+Hubert Antheaume,"St Nicolas, Nantes",Bernard Godin,Ile St Domingue,Commerce,11/02/1671
+Jean Chesneau,Ancenis,? Belliotte,St Nazaire,Travail,11/02/1671
+Jean Chesneau,Ancenis,Bernard Godin,Ile St Domingue,Travail,11/02/1671
+Jérôme de Vocelle,Ile de la Tortue,Jean Grouart,Ile de la Tortue,,23/02/1671
+Hubert Antheaume,"St Nicolas, Nantes",Jérôme de Vocelle,Ile de la Tortue,Finance,23/02/1671
+Marie Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Famille,11/03/1671
+Marie Boucher,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Famille,11/03/1671
+Hubert Antheaume,"St Nicolas, Nantes",Madeline Boucher,"St Nicolas, Nantes",Famille,11/03/1671
+Marie Boucher,"St Nicolas, Nantes",Hubert Antheaume,"St Nicolas, Nantes",Commerce,11/03/1671
+Marie Boucher,"St Nicolas, Nantes",Madeleine Boucher,"St Nicolas, Nantes",Commerce,11/03/1671
+Hubert Antheaume,"St Nicolas, Nantes",Madeline Boucher,"St Nicolas, Nantes",Commerce,11/03/1671
+Marie Boucher,"St Nicolas, Nantes",Roze Boucher,"St Nicolas, Nantes",Famille,28/01/1672
+Marie Boucher,"St Nicolas, Nantes",Roze Boucher,"St Nicolas, Nantes",Commerce,28/01/1672
+Pierre Gaigneur,La Rochelle,Jean Ragniau,La Rochelle,Commerce,08/01/1672
+Pierre Gaigneur,La Rochelle,François Pachon,La Rochelle,Commerce,08/01/1672
+Pierre Gaigneur,La Rochelle,? Arnaud Père,La Rochelle,Commerce,08/01/1672
+François Pachon,La Rochelle,? Arnaud Père,La Rochelle,Commerce,08/01/1672
+François Pachon,La Rochelle,Jean Ragniau,La Rochelle,Commerce,08/01/1672
+? Arnaud Père,La Rochelle,Jean Ragniau,La Rochelle,Commerce,08/01/1672
+Jean Ragniau,La Rochelle,Josué Valens,Ile de Ré,Commerce,08/01/1672
+Nicolas Bachelier sr du Pinier,,Jérôme Merceron,,Finance,08/01/1672
+Jérôme Merceron,,Claude de Cornillier,,Finance,08/01/1672
+Claude de Cornillier,,Nicolas Bachelier sr du Pinier,,Finance,08/01/1672
+Robert Miron,Orléans,Jean de Beausse,Orléans,Finance,08/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Robert Miron,Orléans,Finance,08/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Jean de Beausse,Orléans,Commerce,08/01/1672
+Robert Miron,Orléans,Jean de Beausse,Orléans,Commerce,08/01/1672
+François Pachon,La Rochelle,Josué Valens,Ile de Ré,Commerce,08/01/1672
+? Arnaud Père,La Rochelle,Josué Valens,Ile de Ré,Commerce,08/01/1672
+Pierre Gaigneur,La Rochelle,Josué Valens,Ile de Ré,Commerce,08/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Nicolas Bachelier sr du Pinier,,Finance,08/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Jérôme Merceron,,Finance,08/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Claude de Cornillier,,Finance,08/01/1672
+Nicolas Bachelier,,Jérôme Merceron,,Finance,12/10/1672
+Nicolas Bachelier,,Etienne Huet,,Finance,12/10/1672
+Nicolas Bachelier,,Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Finance,12/10/1672
+Nicolas Bachelier,,? de Flacon,,Finance,12/10/1672
+Nicolas Bachelier,,Pierre Guinebaud,,Finance,12/10/1672
+Nicolas Bachelier,,Claude Lemasne,,Finance,12/10/1672
+Nicolas Bachelier,,Louis Germain,,Finance,12/10/1672
+Jérôme Merceron,,Etienne Huet,,Finance,12/10/1672
+Jérôme Merceron,,Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Finance,12/10/1672
+Jérôme Merceron,,? de Flacon,,Finance,12/10/1672
+Jérôme Merceron,,Pierre Guinebaud,,Finance,12/10/1672
+Jérôme Merceron,,Claude Lemasne,,Finance,12/10/1672
+Jérôme Merceron,,Louis Germain,,Finance,12/10/1672
+Etienne Huet,,Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Finance,12/10/1672
+Etienne Huet,,? de Flacon,,Finance,12/10/1672
+Etienne Huet,,Pierre Guinebaud,,Finance,12/10/1672
+Etienne Huet,,Claude Lemasne,,Finance,12/10/1672
+Etienne Huet,,Louis Germain,,Finance,12/10/1672
+Louis Germain,,Michel Germain sieur de Valecourt,,Commerce,12/10/1672
+Louis Germain,,Michel Germain sieur de Valecourt,,Famille,12/10/1672
+Louis Germain,,Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Finance,12/10/1672
+Louis Germain,,? de Flacon,,Finance,12/10/1672
+Louis Germain,,Pierre Guinebaud,,Finance,12/10/1672
+Louis Germain,,Claude Lemasne,,Finance,12/10/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Robert Miron,,Commerce,12/10/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Jean de Beausse,Orléans,Commerce,12/10/1672
+Robert Miron,Orléans,Jean de Beausse,Orléans,Finance,12/10/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",? de Flacon,,Finance,12/10/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Pierre Guinebaud,,Finance,12/10/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Claude Lemasne,,Finance,12/10/1672
+? de Flacon,,Damoiselle de Perpignan,,Commerce,12/10/1672
+? de Flacon,,Pierre Guinebaud,,Finance,12/10/1672
+? de Flacon,,Claude Lemasne,,Finance,12/10/1672
+Pierre Guinebaud,,Euzebe de Loynes,,Commerce,12/10/1672
+Pierre Guinebaud,,Claude Lemasne,,Finance,12/10/1672
+Nicolas Bachelier,,Raoul Sanson,Montoir,Finance,12/10/1672
+Jérôme Merceron,,Raoul Sanson,Montoir,Finance,12/10/1672
+Etienne Huet,,Raoul Sanson,Montoir,Finance,12/10/1672
+Louis Germain,,Raoul Sanson,Montoir,Finance,12/10/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Raoul Sanson,Montoir,Finance,12/10/1672
+? de Flacon,,Raoul Sanson,Montoir,Finance,12/10/1672
+Pierre Guinebaud,,Raoul Sanson,Montoir,Finance,12/10/1672
+Claude Lemasne,,Raoul Sanson,Montoir,Finance,12/10/1672
+Julien Chesne le jeune,"St Nicolas, Nantes",Nicolas Bachelier,,Finance,12/10/1672
+Julien Chesne le jeune,"St Nicolas, Nantes",Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Finance,12/10/1672
+Eloy Antheaume,"St Gilles, Paris","Eloy Antheaume, père",Paris,Famille,19/03/1668
+Eloy Antheaume,"St Gilles, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,19/03/1668
+Eloy Antheaume,"St Gilles, Paris",Marguerite Antheaume,"St Nicolas des Champs, Paris",Famille,19/03/1668
+Pierre de Marle,"St Nicolas des Champs, Paris",Marguerite Antheaume,"St Nicolas des Champs, Paris",Famille,19/03/1668
+Pierre de Marle,"St Nicolas des Champs, Paris",Eloy Antheaume,"St Gilles, Paris",Famille,19/03/1668
+Eloy Antheaume,"St Gilles, Paris","Eloy Antheaume, père",Paris,Famille,25/06/1673
+Marie Boucher,"St Nicolas des Champs, Paris",Hubert Antheaume,"St Nicolas, Nantes",Commerce,25/06/1673
+Marie Boucher,"St Nicolas des Champs, Paris",Hubert Antheaume,"St Nicolas, Nantes",Famille,25/06/1673
+"Eloy Antheaume, père",Paris,Hubert Antheaume,"St Nicolas, Nantes",Famille,25/06/1673
+"Eloy Antheaume, père",Paris,Marguerite Antheaume,"St Eustache, Paris",Famille,25/06/1673
+"Eloy Antheaume, père",Paris,Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,25/06/1673
+"Eloy Antheaume, père",Paris,Claude Du Mesnil,Paris,Famille,25/06/1673
+Marguerite Antheaume,"St Eustache, Paris",Pierre de Marle,"St Eustache, Paris",Famille,25/06/1673
+Eloy Antheaume,"St Gilles, Paris",Hubert Antheaume,"St Nicolas, Nantes",Famille,25/06/1673
+Eloy Antheaume,"St Gilles, Paris",Marguerite Antheaume,"St Eustache, Paris",Famille,25/06/1673
+Eloy Antheaume,"St Gilles, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,25/06/1673
+Hubert Antheaume,"St Nicolas, Nantes",Marguerite Antheaume,"St Eustache, Paris",Famille,25/06/1673
+Hubert Antheaume,"St Nicolas, Nantes",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,25/06/1673
+Marguerite Antheaume,"St Eustache, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,25/06/1673
+Claude Du Mesnil,Paris,"Jehan Ory, père",,Famille,25/06/1673
+Claude Du Mesnil,Paris,Jehan Ory,,Famille,25/06/1673
+"Jehan Ory, père",Paris,Jehan Ory,,Famille,25/06/1673
+Eloy Antheaume,"St Gilles, Paris","Eloy Antheaume, père",Paris,Famille,17/03/1674
+Marie Boucher,"St Severin, Paris",Hubert Antheaume,"St Nicolas, Nantes",Commerce,17/03/1674
+Marie Boucher,"St Severin, Paris",Hubert Antheaume,"St Nicolas, Nantes",Famille,17/03/1674
+"Eloy Antheaume, père",Paris,Hubert Antheaume,"St Nicolas, Nantes",Famille,17/03/1674
+"Eloy Antheaume, père",Paris,Marguerite Antheaume,"St Germain L'Auxerrois, Paris",Famille,17/03/1674
+"Eloy Antheaume, père",Paris,Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,17/03/1674
+"Eloy Antheaume, père",Paris,Claude Du Mesnil,Paris,Famille,17/03/1674
+Marguerite Antheaume,"St Germain L'Auxerrois, Paris",Pierre de Marle,"St Germain L'Auxerrois, Paris",Famille,17/03/1674
+Eloy Antheaume,"St Gilles, Paris",Hubert Antheaume,"St Nicolas, Nantes",Famille,17/03/1674
+Eloy Antheaume,"St Gilles, Paris",Marguerite Antheaume,"St Germain L'Auxerrois, Paris",Famille,17/03/1674
+Eloy Antheaume,"St Gilles, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,17/03/1674
+Hubert Antheaume,"St Nicolas, Nantes",Marguerite Antheaume,"St Germain L'Auxerrois, Paris",Famille,17/03/1674
+Hubert Antheaume,"St Nicolas, Nantes",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,17/03/1674
+Marguerite Antheaume,"St Germain L'Auxerrois, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,17/03/1674
+Claude Du Mesnil,Paris,Jehan Du Mesnil,,Famille,17/03/1674
+Catherine Benard,Paris,Pierre Girard,,Famille,17/03/1674
+Claude Gohard,"St Sulpice, Paris",Eloy Antheaume,"St Gilles, Paris",Finance,17/03/1674
+Claude Gohard,"St Sulpice, Paris",Marie Boucher,"St Severin, Paris",Finance,17/03/1674
+Claude Gohard,"St Sulpice, Paris",Marguerite Antheaume,"St Germain L'Auxerrois, Paris",Finance,17/03/1674
+Claude Gohard,"St Sulpice, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Finance,17/03/1674
+Claude Du Mesnil,Paris,Catherine Benard,Paris,Finance,17/03/1674
+"Eloy Antheaume, père",Paris,Catherine Benard,Paris,Finance,17/03/1674
+Hubert Antheaume,"St Severin, Paris",Marie Boucher,,Commerce,19/08/1671
+Hubert Antheaume,"St Severin, Paris",Marie Boucher,,Famille,19/08/1671
+Eloy Antheaume père,"St Germain des Prés, Paris",Claude Du Mesnil,"St Germain des Prés, Paris",Famille,19/08/1671
+Hubert Antheaume,"St Severin, Paris",Eloy Antheaume père,"St Germain des Prés, Paris",Famille,19/08/1671
+Hubert Antheaume,"St Severin, Paris",Claude Du Mesnil,"St Germain des Prés, Paris",Famille,19/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Anne Vallet,"St Leu St Gilles, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Madeleine Antheaume,"St Lazare, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Jean Antheaume père,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Joseph Estienne Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Jean Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Marie Antheaume,"St Eustache, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Madeleine Antheaume 2,"St André des Arts, Paris",Famille,28/08/1671
+Joseph Estienne Antheaume,"St Nicolas des Champs, Paris",Jean Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Joseph Estienne Antheaume,,Marie Antheaume,"St Eustache, Paris",Famille,28/08/1671
+Joseph Estienne Antheaume,,Madeleine Antheaume 2,"St André des Arts, Paris",Famille,28/08/1671
+Jean Antheaume,"St Nicolas des Champs, Paris",Marie Antheaume,"St Eustache, Paris",Famille,28/08/1671
+Jean Antheaume,"St Nicolas des Champs, Paris",Madeleine Antheaume é,"St André des Arts, Paris",Famille,28/08/1671
+Marie Antheaume,"St Eustache, Paris",Madeleine Antheaume 2,"St André des Arts, Paris",Famille,28/08/1671
+Marie Antheaume,"St Eustache, Paris",Jean Estienne Martin,"St Eustache, Paris",Famille,28/08/1671
+Madeleine Antheaume 2,"St André des Arts, Paris",Pierre Damoiseau,"St André des Arts, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Eloy Antheaume,"St Leu St Gilles, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Claude Du Mesnil,,Famille,28/08/1671
+Claude Du Mesnil,,Eloy Antheaume,"St Leu St Gilles, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Jean Ory père,,Famille,28/08/1671
+Claude Du Mesnil,,Jean Ory,,Famille,28/08/1671
+Jean Ory père,,Jean Ory,,Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Nicolas de Longueil,"St Germain l'Auxerrois, Paris",,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Nicolas de Longueil,"St Germain l'Auxerrois, Paris",Finance,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Nicolas de Longueil,"St Germain l'Auxerrois, Paris",,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Nicolas de Longueil,"St Germain l'Auxerrois, Paris",,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",Finance,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Anne Vallet,"St Leu St Gilles, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Jean Antheaume père,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",Finance,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",Finance,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Anne Vallet,"St Leu St Gilles, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Marguerite Lescallier,"St Nicolas des Champs, Paris",Jean Antheaume père,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",Finance,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Marguerite Lescallier,"St Nicolas des Champs, Paris",,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Hubert Antheaume,"St Severin, Paris",,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",,28/08/1671
+Madeleine Antheaume,"St Nicolas des Champs, Paris",Pierre de Marle,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Jacques Antheaume,"St Nicolas des Champs, Paris",Finance,28/08/1671
+Hubert Antheaume,"St Severin, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",Finance,28/08/1671
+Jacques Antheaume,"St Nicolas des Champs, Paris",Madeleine Antheaume,"St Nicolas des Champs, Paris",,28/08/1671
+Eloy Antheaume père,,Eloy Antheaume,"St Leu St Gilles, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Eloy Antheaume père,,Claude Du Mesnil,,Famille,28/08/1671
+Claude Du Mesnil,,Eloy Antheaume,"St Leu St Gilles, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Hubert Antheaume,"St Severin, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Jacques Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Madeleine Antheaume,"St Nicolas des Champs, Paris",Famille,28/08/1671
+Claude Du Mesnil,,Jean Ory père,,Famille,28/08/1671
+Claude Du Mesnil,,Jean Ory,,Famille,28/08/1671
+Jean Ory père,,Jean Ory,,Famille,28/08/1671
+Eloy Antheaume,"St Leu St Gilles, Paris",Antoine Antheaume,,Famille,28/08/1671
+Marie Boucher,"St Nicolas, Nantes",Mathurin Dugast,"St Saturnin, Nantes",,26/06/1666
+Marie Boucher,"St Nicolas, Nantes",Jean Masson Lesné,Orléans,Commerce,26/06/1666
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Jean Masson Lesné,Orléans,Commerce,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Jean Masson Lesné,Orléans,Commerce,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,31/10/1667
+Marie Boucher,"St Nicolas, Nantes",Jean Masson Lesné,Orléans,Commerce,31/10/1667
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,01/11/1667
+Marie Boucher,"St Nicolas, Nantes",Jean Masson Lesné,Orléans,Commerce,01/11/1667
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Euzebe de Loynes,Orléans,Commerce,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Euzebe de Loynes,Orléans,Commerce,27/10/1667
+Marie Boucher,"St Nicolas, Nantes",Julien Gerard sr de Nays,"St Nicolas, Nantes",Finance,13/01/1668
+Marie Boucher,"St Nicolas, Nantes",Jean Masson Lesné,Orléans,Commerce,13/01/1668
+Marie Boucher,"St Nicolas, Nantes",Jean Ruyo,Penerf,Finance,11/07/1668
+Marie Boucher,"St Nicolas, Nantes",François Le Pelletier,Penerf,Finance,11/07/1668
+Marie Boucher,"St Nicolas, Nantes",François Lemasson,Orléans,Commerce,11/07/1668
+Marie Boucher,"St Nicolas, Nantes",Jeanne Renard,,Finance,19/02/1670
+Jeanne Renard,,Charles Souyn défunt,,Famille,19/02/1670
+Jeanne Renard,,Charles Souyn fils,,Famille,19/02/1670
+Marie Boucher,"St Nicolas, Nantes",Charles Souyn fils,,Finance,19/02/1670
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Maude Lequere,Le Croisic,Finance,12/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Charles Moruan,Le Croisic,Finance,12/01/1672
+Maude Lequere,Le Croisic,Charles Moruan,Le Croisic,Finance,12/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Robert Miron,Orléans,Commerce,12/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Jean de Beausse,Orléans,Commerce,12/01/1672
+Robert Miron,Orléans,Jean de Beausse,Orléans,Commerce,12/01/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Maude Lequere,Le Croisic,Finance,02/01/1673
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Charles Moruan,Le Croisic,Finance,02/01/1673
+Maude Lequere,Le Croisic,Charles Moruan,Le Croisic,Finance,02/01/1673
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Robert Miron,Orléans,Commerce,02/01/1673
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Jean de Beausse,Orléans,Commerce,02/01/1673
+Robert Miron,Orléans,Jean de Beausse,Orléans,Finance,02/01/1673
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Nicolas Hotman,Orléans,Finance,25/08/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",François Lemasson,Orléans,Commerce,25/08/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Nicolas Hotman,Orléans,Finance,25/08/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Robert Miron,Orléans,Commerce,25/08/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Jean de Beausse,Orléans,Commerce,25/08/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",Nicolas Hotman,Orléans,Finance,23/09/1672
+Marie Boucher et Hubert Antheaume Cie,"St Nicolas, Nantes",François Lemasson,Orléans,Commerce,23/09/1672

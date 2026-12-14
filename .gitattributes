@@ -1,0 +1,4 @@
+# Preserve the raw bytes used by the data and viewer SHA-256 checks.
+/assets/data/**/*.csv -text
+/public/vistorian2/lib/netpanorama-template-viewer/index.js -text
+/public/vistorian2/templates/nodelink.json -text

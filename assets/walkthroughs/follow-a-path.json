@@ -1,0 +1,165 @@
+{
+    "name": "follow-a-path",
+    "title": "Follow a Path",
+    "abstract": "Follow a selected path in order, exploring each node’s neighborhood and the link to the next stop.",
+    "walkthrough": "walkthrough",
+    "walkthroughType": "path",
+    "children": [
+        {
+            "name": "the-path",
+            "title": "The Path",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "path-node-count",
+                    "title": "Route overview",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "statistics"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links"
+                    ]
+                },
+                {
+                    "name": "path-average-weight-comparison",
+                    "title": "Path and network averages",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "weight"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ],
+                    "moreAbout": [
+                        "path-strongest-link",
+                        "path-weakest-link"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "follow-path",
+            "title": "Along the Path",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "path-node-a-degree",
+                    "title": "Stop 1",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "path-node-a-outside-neighbors",
+                    "title": "Outside neighbors of stop 1",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "path-node-a-next-link",
+                    "title": "Next link from stop 1",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links"
+                    ]
+                },
+                {
+                    "name": "path-node-b-degree",
+                    "title": "Stop 2",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "path-node-b-outside-neighbors",
+                    "title": "Outside neighbors of stop 2",
+                    "walkthrough": "slide",
+                    "scope": "path",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+[
+    {
+        "name": "network-overview",
+        "title": "Network Overview",
+        "type": "overall",
+        "selectionRequirement": "dataset",
+        "abstract": "Overviews an entire network with respect to the number of nodes, links, density, as well as important nodes."
+    },
+    {
+        "name": "subgraph-overview",
+        "title": "Subgraph Overview",
+        "type": "subgraph",
+        "selectionRequirement": "graph",
+        "abstract": "Reviews a specific subgraph, its important nodes, density, links, and ties to the rest of the network."
+    },
+    {
+        "name": "community-exploration",
+        "title": "Community Exploration",
+        "type": "overall",
+        "selectionRequirement": "dataset",
+        "abstract": "Explores and compares clusters in the network; their sizes, connections, and important nodes."
+    },
+    {
+        "name": "centrality-exploration",
+        "title": "Centrality Exploration",
+        "type": "overall",
+        "selectionRequirement": "dataset",
+        "abstract": "Explores nodes based on different centrality measures (degree, in-betweenness)."
+    },
+    {
+        "name": "two-subgraphs-comparison",
+        "title": "Subgraph Comparison",
+        "type": "two-subgraphs",
+        "selectionRequirement": "two-subgraphs",
+        "abstract": "Compare the size and internal structure of two selected subgraphs, then explore the links between them."
+    },
+    {
+        "name": "two-nodes-comparison",
+        "title": "Compare Two Nodes",
+        "type": "two-nodes",
+        "selectionRequirement": "two-nodes",
+        "abstract": "Compare how two nodes connect to each other, how they rank in the network and which neighbors they share."
+    },
+    {
+        "name": "ego-network-analysis",
+        "title": "Ego-network Analysis",
+        "type": "one-node",
+        "selectionRequirement": "one-node",
+        "abstract": "Explores the network around a specified node and its neighbors, including important nodes and link weights."
+    },
+    {
+        "name": "possible-paths-between-two-nodes",
+        "title": "Possible Paths",
+        "type": "two-nodes",
+        "selectionRequirement": "two-nodes",
+        "abstract": "Find the shortest routes by hop count and compare up to three other routes between the selected nodes."
+    },
+    {
+        "name": "follow-a-path",
+        "title": "Follow a Path",
+        "type": "path",
+        "selectionRequirement": "path",
+        "abstract": "Follow a selected path in order, exploring each node’s neighborhood and the link to the next stop."
+    },
+    {
+        "name": "temporal-network-exploration",
+        "title": "Temporal Exploration",
+        "type": "temporal",
+        "selectionRequirement": "dataset",
+        "abstract": "Explore the full history, compare consecutive periods and trace how participation and connectivity change."
+    }
+]

@@ -1,0 +1,15 @@
+{
+    "reviewedAt": "2026-12-14",
+    "reviewBefore": "2027-01-14",
+    "documentation": "deploy/README.md",
+    "advisories": {
+        "https://github.com/advisories/GHSA-36jr-mh4h-2g58": {
+            "severity": "high",
+            "title": "d3-color vulnerable to ReDoS"
+        },
+        "https://github.com/advisories/GHSA-fq6p-x6j3-cmmq": {
+            "severity": "high",
+            "title": "Denial of service in three"
+        }
+    }
+}

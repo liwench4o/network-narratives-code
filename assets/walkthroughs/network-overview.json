@@ -1,0 +1,327 @@
+{
+    "name": "network-overview",
+    "title": "Network Overview",
+    "abstract": "Overviews an entire network with respect to the number of nodes, links, density, as well as important nodes.",
+    "walkthrough": "walkthrough",
+    "walkthroughType": "overall",
+    "children": [
+        {
+            "name": "general-info-overall",
+            "moreAbout": {
+                "sources": []
+            },
+            "title": "General Information",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "children": [
+                {
+                    "name": "geographic-position",
+                    "title": "Geographic position",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "geography"
+                    ],
+                    "requires": [
+                        "node-geography"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null
+                },
+                {
+                    "name": "node-number",
+                    "title": "Number of nodes",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "statistics",
+                        "nodes"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
+                },
+                {
+                    "name": "link-number",
+                    "title": "Number of links",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "network-density",
+                    "title": "Network density",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "density"
+                    ],
+                    "requires": [
+                        "links",
+                        "density"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null
+                }
+            ]
+        },
+        {
+            "name": "link-weight-info-overall",
+            "title": "Link Information",
+            "walkthrough": "section",
+            "sectionType": "weight",
+            "children": [
+                {
+                    "name": "total-link-weight",
+                    "moreAbout": [
+                        "node-link-gain",
+                        "node-link-loss"
+                    ],
+                    "title": "Total link weight",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "weighted",
+                    "topic": [
+                        "weight"
+                    ],
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null
+                },
+                {
+                    "name": "average-link-weight",
+                    "title": "Average link weight",
+                    "text": "",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "weighted",
+                    "topic": [
+                        "weight"
+                    ],
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ],
+                    "walkthrough": "slide",
+                    "extensible": true,
+                    "extension": null
+                },
+                {
+                    "name": "strongest-link",
+                    "moreAbout": [
+                        "strongest-link-2",
+                        "strongest-link-3"
+                    ],
+                    "title": "Strongest link",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "weighted",
+                    "topic": [
+                        "weight"
+                    ],
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null
+                },
+                {
+                    "name": "weakest-link",
+                    "title": "Weakest link",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "weighted",
+                    "topic": [
+                        "weight"
+                    ],
+                    "requires": [
+                        "links",
+                        "meaningful-link-weights"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null
+                }
+            ]
+        },
+        {
+            "name": "connectivity-info-overall",
+            "moreAbout": {
+                "sources": [
+                    "centrality-exploration/degree-centrality",
+                    "centrality-exploration/betweenness-centrality",
+                    "centrality-exploration/closeness-centrality"
+                ]
+            },
+            "title": "Node Centrality",
+            "walkthrough": "section",
+            "sectionType": "connectivity",
+            "children": [
+                {
+                    "name": "node-degree-outlier-top",
+                    "title": "Top connected nodes (highest degree)",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "return": "subgraph"
+                },
+                {
+                    "name": "most-connected-node",
+                    "title": "Most connected node",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null,
+                    "return": "one-node"
+                },
+                {
+                    "name": "node-most-incoming-link",
+                    "title": "Node with highest total incoming link weight",
+                    "text": "",
+                    "scope": "overall",
+                    "linkType": "directed",
+                    "weightType": "weighted",
+                    "topic": [
+                        "weight"
+                    ],
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "directed-links"
+                    ],
+                    "walkthrough": "slide",
+                    "extensible": true,
+                    "extension": null,
+                    "return": "one-node"
+                },
+                {
+                    "name": "node-most-outgoing-link",
+                    "title": "Node with highest total outgoing link weight",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "directed",
+                    "weightType": "weighted",
+                    "topic": [
+                        "weight"
+                    ],
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "directed-links"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null,
+                    "return": "one-node"
+                },
+                {
+                    "name": "node-degree-outlier-bottom",
+                    "title": "Least connected nodes (lowest degree)",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "outliers"
+                    ],
+                    "requires": [
+                        "nodes",
+                        "degree"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "return": "subgraph"
+                }
+            ]
+        },
+        {
+            "name": "cluster-info-overall",
+            "moreAbout": {
+                "sources": [
+                    "community-exploration/cluster-info-overall"
+                ]
+            },
+            "title": "Clusters",
+            "walkthrough": "section",
+            "sectionType": "connectivity",
+            "children": [
+                {
+                    "name": "node-cluster",
+                    "title": "Node clusters",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "overview"
+                    ],
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "clusterable"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null
+                }
+            ]
+        }
+    ]
+}

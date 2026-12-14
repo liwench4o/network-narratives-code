@@ -1,0 +1,208 @@
+{
+    "name": "centrality-exploration",
+    "title": "Centrality Exploration",
+    "abstract": "Explores nodes based on different centrality measures (degree, in-betweenness).",
+    "walkthrough": "walkthrough",
+    "walkthroughType": "overall",
+    "children": [
+        {
+            "name": "high-level-quantities",
+            "moreAbout": {
+                "sources": []
+            },
+            "title": "High-level Quantities",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "children": [
+                {
+                    "name": "node-number",
+                    "title": "Number of nodes",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "statistics"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes"
+                    ]
+                },
+                {
+                    "name": "link-number",
+                    "title": "Number of links",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "network-density",
+                    "title": "Network density",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "weighted",
+                    "topic": [
+                        "density"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "density"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "degree-centrality",
+            "moreAbout": {
+                "allow": [
+                    "node-degree-outlier-top"
+                ]
+            },
+            "title": "Degree Centrality",
+            "walkthrough": "section",
+            "sectionType": "centrality",
+            "children": [
+                {
+                    "name": "average-degree-centrality",
+                    "title": "Average degree centrality",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "most-connected-node",
+                    "title": "Most connected node",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null,
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "least-connected-node",
+                    "title": "Least connected node",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "betweenness-centrality",
+            "moreAbout": {
+                "sources": []
+            },
+            "title": "Betweenness Centrality",
+            "walkthrough": "section",
+            "sectionType": "centrality",
+            "children": [
+                {
+                    "name": "highest-betweenness-centrality",
+                    "title": "Highest betweenness centrality",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null,
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "closeness-centrality",
+            "moreAbout": {
+                "sources": []
+            },
+            "title": "Closeness Centrality",
+            "walkthrough": "section",
+            "sectionType": "centrality",
+            "children": [
+                {
+                    "name": "highest-closeness-centrality",
+                    "title": "Highest closeness centrality",
+                    "walkthrough": "slide",
+                    "scope": "overall",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "nodes"
+                    ],
+                    "text": "",
+                    "extensible": true,
+                    "extension": null,
+                    "return": "one-node",
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        }
+    ]
+}

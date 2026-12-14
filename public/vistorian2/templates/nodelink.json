@@ -1,0 +1,770 @@
+{
+  "zoom": true,
+  "pan": {
+    "modifierKeyRequired": null
+  },
+  "exportButton": true,
+  "saveLocalStorage": false,
+  "data": "[dataDefinition]",
+  "networks": "[networksDefinition]",
+  "width": "[width]",
+  "height": "[height]",
+  "parameters": [
+    {
+      "name": "hoveredNode",
+      "network": "network",
+      "type": "selection",
+      "clearOnBackgroundClick": true
+    },
+    {
+      "name": "selectedNodes",
+      "network": "network",
+      "type": "selection",
+      "clearOnBackgroundClick": false
+    },
+    {
+      "name": "tourFocusActive",
+      "value": "[tourFocusActive]"
+    },
+    {
+      "name": "tourFocus",
+      "network": "network",
+      "type": "selection"
+    },
+    {
+      "name": "tourEmphasis",
+      "network": "network",
+      "type": "selection"
+    },
+    {
+      "name": "tourNodeColors",
+      "value": "[tourNodeColors]"
+    },
+    {
+      "name": "tourNodeOpacities",
+      "value": "[tourNodeOpacities]"
+    },
+    {
+      "name": "tourLinkColors",
+      "value": "[tourLinkColors]"
+    },
+    {
+      "name": "tourLinkOpacities",
+      "value": "[tourLinkOpacities]"
+    },
+    {
+      "name": "tourLinkContext",
+      "value": {}
+    },
+    {
+      "name": "tourLinkMode",
+      "value": "[tourLinkMode]"
+    },
+    {
+      "name": "neighbours",
+      "source": "hoveredNode",
+      "transform": [
+        {
+          "type": "neighbours",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "name": "selectedNeighbours",
+      "source": "selectedNodes",
+      "transform": [
+        {
+          "type": "neighbours",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "name": "selectedCommonNeighbours",
+      "source": "selectedNodes",
+      "transform": [
+        {
+          "type": "commonNeighbours",
+          "direction": "both"
+        }
+      ]
+    },
+    {
+      "name": "nodeTypeInShape",
+      "value": "[nodeTypeInShape]"
+    },
+    {
+      "name": "showLabels",
+      "bind": {
+        "input": "checkbox",
+        "label": "Show Labels"
+      },
+      "value": true
+    },
+    {
+      "name": "nodeSizeParam",
+      "bind": {
+        "input": "range",
+        "event": "onChange",
+        "label": "Node size",
+        "min": "0",
+        "max": "100",
+        "step": ".1"
+      },
+      "value": 2
+    },
+    {
+      "name": "nodeOpacityParam",
+      "bind": {
+        "input": "range",
+        "label": "Node opacity",
+        "min": "0.0",
+        "max": "1",
+        "step": "0.05"
+      },
+      "value": 1
+    },
+    {
+      "name": "unselectedOpacity",
+      "bind": {
+        "input": "range",
+        "label": "Unselected opacity",
+        "min": "0.0",
+        "max": "1",
+        "step": "0.05"
+      },
+      "value": 0.15
+    },
+    {
+      "name": "linkWidthParam",
+      "bind": {
+        "input": "range",
+        "label": "Link width",
+        "min": "0",
+        "max": "5",
+        "step": ".1"
+      },
+      "value": 1
+    },
+    {
+      "name": "linkOpacityParam",
+      "bind": {
+        "input": "range",
+        "label": "Link opacity",
+        "min": "0",
+        "max": "1",
+        "step": "0.05"
+      },
+      "value": 0.6
+    },
+    {
+      "name": "labelDensityParam",
+      "bind": {
+        "input": "range",
+        "event": "onChange",
+        "label": "Label density",
+        "min": "0",
+        "max": "20",
+        "step": "1"
+      },
+      "value": 2
+    },
+    {
+      "name": "labelSizeParam",
+      "bind": {
+        "input": "range",
+        "event": "onChange",
+        "label": "Label size",
+        "min": "5",
+        "max": "25",
+        "step": "1"
+      },
+      "value": 13
+    },
+    {
+      "name": "linkGapParam",
+      "bind": {
+        "input": "range",
+        "event": "onChange",
+        "label": "Link Gap",
+        "min": "0",
+        "max": "5",
+        "step": ".5"
+      },
+      "value": 3
+    },
+    {
+      "name": "time",
+      "bind": {
+        "input": "brush",
+        "axisType": "time",
+        "network": "network",
+        "for": "links",
+        "field": "data._time"
+      }
+    },
+    {
+      "name": "linkTypeFilter",
+      "value": []
+    },
+    {
+      "name": "nodeClusterColors",
+      "value": {}
+    },
+    {
+      "name": "temporalInactiveNodes",
+      "value": {}
+    },
+    {
+      "name": "selectionHaloColors",
+      "value": {}
+    }
+  ],
+  "layouts": [
+    {
+      "name": "layout",
+      "network": "network",
+      "type": "webcola",
+      "avoidOverlap": true
+    }
+  ],
+  "scales": [
+    {
+      "name": "radius",
+      "type": "linear",
+      "range": [
+        10,
+        150
+      ],
+      "rangeMapFunction": "datum * params.nodeSizeParam",
+      "domain": {
+        "data": "network.nodes",
+        "field": "degree"
+      }
+    },
+    {
+      "name": "nodeShape",
+      "type": "ordinal",
+      "range": "[nodeTypeShapeScheme]",
+      "domain": {
+        "data": "network.nodes",
+        "field": "data.type0"
+      },
+      "legend": {"expression": "params.nodeTypeInShape"}
+    },
+    {
+      "name": "nodeColor",
+      "type": "ordinal",
+      "range": "[colorScheme]",
+      "domain": {
+        "data": "network.nodes",
+        "field": "data.type0"
+      },
+      "legend": {"expression": "!params.nodeTypeInShape"}
+    },
+    {
+      "name": "edgeColor",
+      "type": "ordinal",
+      "range": "[colorScheme]",
+      "domain": {
+        "data": "network.links",
+        "field": "linkType"
+      }
+    },
+    {
+      "name": "edgeWidth",
+      "type": "linear",
+      "range": [
+        1,
+        5
+      ],
+      "rangeMapFunction": "datum * params.linkWidthParam",
+      "domain": {
+        "data": "network.links",
+        "field": "linkWeight"
+      }
+    },
+    {
+      "name": "edgeOpacity",
+      "type": "linear",
+      "range": [
+        0,
+        0.8
+      ],
+      "rangeMapFunction": "datum * params.linkOpacityParam",
+      "domain": {
+        "data": "network.links",
+        "field": "linkWeight"
+      }
+    }
+  ],
+  "vis": [
+    {
+      "entries": "network.nodes",
+      "layout": "layout",
+      "if": "!params.tourFocusActive && params.selectionHaloColors[datum.id] == null",
+      "mark": {
+        "type": "circle",
+        "area": {
+          "conditions": [
+            {
+              "test": "params.selectedNodes.nodes.length > 0 && (indexof(params.selectedNodes.nodes, datum) > -1)",
+              "value": 1400
+            },
+            {
+              "test": "params.selectedNodes.nodes.length > 1 && params.selectedCommonNeighbours.nodes.length > 0 && (indexof(params.selectedCommonNeighbours.nodes, datum) > -1)",
+              "value": 1100
+            }
+          ]
+        },
+        "opacity": 0.4,
+        "fill": {
+          "conditions": [
+            {
+              "test": "params.selectedNodes.nodes.length > 0 && (indexof(params.selectedNodes.nodes, datum) > -1)",
+              "value": "#777"
+            },
+            {
+              "test": "params.selectedNodes.nodes.length > 1 && params.selectedCommonNeighbours.nodes.length > 0 && (indexof(params.selectedCommonNeighbours.nodes, datum) > -1)",
+              "value": "lightgray"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "entries": "network.nodes",
+      "layout": "layout",
+      "if": "params.selectionHaloColors[datum.id] != null",
+      "mark": {
+        "type": "circle",
+        "area": {
+          "//": "the selection disc of the older tours, sized for groups of nodes so neighbouring halos merge",
+          "expression": "320 * params.nodeSizeParam"
+        },
+        "fill": {
+          "//": "the user's selection in its role color (A, B), or neutral while a pick is pending",
+          "expression": "params.selectionHaloColors[datum.id]"
+        },
+        "opacity": 1
+      }
+    },
+    {
+      "entries": "network.links",
+      "layout": "layout",
+
+      "mark": {
+        "type": "linkpath",
+        "start": "source",
+        "end": "target",
+        "colorGradient": "[isDirected]",
+        "parallelLinksType": "curve",
+        "parallelLinksGap": {
+          "expression": "params.linkGapParam"
+        },
+        "stroke": {
+          "conditions": [
+            {
+              "//": "tour semantic context links are always gray",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none' && indexof(params.tourFocus.links, datum) == -1",
+              "value": "#c3cad4"
+            },
+            {
+              "test": "params.tourFocusActive && params.tourLinkColors[datum.data && datum.data.id != null ? datum.data.id : datum.id] != null",
+              "expression": "params.tourLinkColors[datum.data && datum.data.id != null ? datum.data.id : datum.id]"
+            },
+            {
+              "test": "datum.linkType == null || datum.linkType == ''",
+              "value": "#999999"
+            }
+          ],
+          "field": "linkType",
+          "scale": "edgeColor"
+        },
+        "strokeWidth": {
+          "conditions": [
+            {
+              "//": "tour semantic emphasis link",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.links, datum) > -1",
+              "expression": "params.linkWidthParam * 2.5"
+            },
+            {
+              "//": "tour semantic focus link",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none' && indexof(params.tourFocus.links, datum) > -1",
+              "expression": "params.linkWidthParam * 1.25"
+            },
+            {
+              "//": "tour semantic context links stay thin regardless of weight",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none'",
+              "expression": "params.linkWidthParam * 0.6"
+            },
+            {
+              "test": "datum.linkWeight == null",
+              "value": "params.linkWidthParam"
+            }
+          ],
+          "field": "linkWeight",
+          "scale": "edgeWidth"
+        },
+//        "strokeWidth": {
+//          "expression": "datum.linkWeight == null ? params.linkWidthParam : 0.1 * datum.linkWeight * params.linkWidthParam"
+//        },
+        "opacity": {
+          "conditions": [
+            {
+              "//": "hide links outside the controlled link type filter",
+              "test": "params.linkTypeFilter.length > 0 && indexof(params.linkTypeFilter, datum.linkType) == -1",
+              "value": 0
+            },
+            {
+              "//": "if link is not in time, don't show it whatsoever",
+              "test": "params.time != null && datum.data._time != null && (datum.data._time < params.time[0] || datum.data._time > params.time[1])",
+              "value": 0
+            },
+            {
+              "//": "tour semantic emphasized link",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.links, datum) > -1 && params.tourLinkOpacities[datum.data && datum.data.id != null ? datum.data.id : datum.id] != null",
+              "expression": "params.tourLinkOpacities[datum.data && datum.data.id != null ? datum.data.id : datum.id]"
+            },
+            {
+              "//": "tour semantic emphasized link",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.links, datum) > -1",
+              "expression": "min(1, params.linkOpacityParam * 1.5)"
+            },
+            {
+              "//": "tour semantic focus link",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none' && indexof(params.tourFocus.links, datum) > -1 && params.tourLinkOpacities[datum.data && datum.data.id != null ? datum.data.id : datum.id] != null",
+              "expression": "params.tourLinkOpacities[datum.data && datum.data.id != null ? datum.data.id : datum.id]"
+            },
+            {
+              "//": "tour semantic focus link",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none' && indexof(params.tourFocus.links, datum) > -1",
+              "expression": "params.linkOpacityParam"
+            },
+            {
+              "//": "outside this slide's link context, after the focus and time/type rules",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none' && params.tourLinkContext.ids != null && params.tourLinkContext.ids[datum.data && datum.data.id != null ? datum.data.id : datum.id] != true",
+              "value": 0
+            },
+            {
+              "//": "tour semantic context link",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none'",
+              "expression": "params.unselectedOpacity"
+            },
+            {
+              "//": "by default",
+              "test": "params.selectedNodes.nodes.length == 0 && params.hoveredNode.nodes.length == 0",
+              "expression": "params.linkOpacityParam"
+            },
+            {
+              "//": "if the link is linked to a hovered node, show strong",
+              "test": "params.hoveredNode.nodes.length > 0 && indexof(params.neighbours.links, datum) > -1",
+//              "value": 1,
+              "expression": "params.linkOpacityParam"
+            },
+            {
+              "//": "if the link is linked to a selected node",
+              "test": "params.selectedNodes.nodes.length > 0 && indexof(params.selectedNeighbours.links, datum) > -1",
+              "expression": "params.linkOpacityParam"
+            },
+            {
+              "//": "selected neighbour",
+              "test": "params.hoveredNode.nodes.length > 0",
+              "value": 0.1
+            },
+            {
+              "//": "selected neighbour",
+              "test": "params.selectedNeighbours.nodes.length > 0",
+              "expression": "params.unselectedOpacity"
+            }
+          ],
+          "expression": ".1"
+        },
+        "shape": "line"
+      }
+    },
+    {
+      "entries": "network.nodes",
+      "layout": "layout",
+      "actions": [
+        {
+          "interaction": "select",
+          "using": "cursor",
+          "event": "mouseover",
+          "action": "replace",
+          "selection": "hoveredNode"
+        },
+        {
+          "interaction": "select",
+          "using": "cursor",
+          "event": "mouseout",
+          "action": "remove",
+          "selection": "hoveredNode"
+        },
+        {
+          "interaction": "select",
+          "using": "cursor",
+          "event": "click",
+          "action": "toggle",
+          "selection": "selectedNodes"
+        }
+      ],
+      "mark": {
+        "type": "symbol",
+        "shape": {
+          "conditions": [
+            {
+              "test": "!params.nodeTypeInShape",
+              "value": "circle"
+            }
+          ],
+          "field": "data.type0",
+          "scale": "nodeShape"
+        },
+        "area": {
+          "conditions": [
+            {
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.nodes, datum) > -1",
+              "expression": "110 * params.nodeSizeParam"
+            },
+            {
+              "test": "params.tourFocusActive && indexof(params.tourFocus.nodes, datum) > -1",
+              "expression": "55 * params.nodeSizeParam"
+            },
+            {
+              "test": "params.tourFocusActive",
+              "expression": "10 * params.nodeSizeParam"
+            }
+          ],
+          "field": "degree",
+          "scale": "radius",
+          "//expression": "10 + datum.degree * params.nodeSizeParam"
+        },
+        "fill": {
+          "conditions": [
+            {
+              "//": "tour semantic context nodes are always gray",
+              "test": "params.temporalInactiveNodes[datum.id] == true || (params.tourFocusActive && params.tourLinkMode != 'none' && indexof(params.tourFocus.nodes, datum) == -1)",
+              "value": "#b3bac5"
+            },
+            {
+              "test": "params.tourFocusActive && (params.tourNodeColors[datum.id] != null || params.tourNodeColors[datum.data.id] != null)",
+              "expression": "params.tourNodeColors[datum.id] != null ? params.tourNodeColors[datum.id] : params.tourNodeColors[datum.data.id]"
+            },
+            {
+              "test": "params.nodeClusterColors[datum.id] != null",
+              "expression": "params.nodeClusterColors[datum.id]"
+            },
+            {
+              "test": "params.nodeTypeInShape",
+              "value": "black"
+            },
+            {
+              "test": "datum.data.type0 == null || datum.data.type0 == ''",
+              "value": "#333333"
+            }
+          ],
+          "field": "data.type0",
+          "scale": "nodeColor"
+        },
+        "stroke": {
+          "conditions": [
+            {
+              "//": "tour semantic emphasis node: a white ring, not a dark outline",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.nodes, datum) > -1",
+              "value": "white"
+            },
+            {
+              "//": "tour semantic focus node",
+              "test": "params.tourFocusActive && indexof(params.tourFocus.nodes, datum) > -1",
+              "value": "white"
+            }
+          ],
+          "value": "white"
+        },
+        "strokeWidth": {
+          "conditions": [
+            {
+              "//": "tour semantic emphasis node",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.nodes, datum) > -1",
+              "value": 2.5
+            },
+            {
+              "//": "tour semantic focus node",
+              "test": "params.tourFocusActive && indexof(params.tourFocus.nodes, datum) > -1",
+              "value": 1.25
+            }
+          ],
+          "value": 1
+        },
+        "opacity": {
+          "conditions": [
+            {
+              "test": "params.temporalInactiveNodes[datum.id] == true",
+              "value": 0.1
+            },
+            {
+              "//": "tour semantic focus node with explicit opacity",
+              "test": "params.tourFocusActive && indexof(params.tourFocus.nodes, datum) > -1 && (params.tourNodeOpacities[datum.id] != null || params.tourNodeOpacities[datum.data.id] != null)",
+              "expression": "params.tourNodeOpacities[datum.id] != null ? params.tourNodeOpacities[datum.id] : params.tourNodeOpacities[datum.data.id]"
+            },
+            {
+              "//": "tour semantic emphasis node",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.nodes, datum) > -1",
+              "expression": "min(1, params.nodeOpacityParam * 2)"
+            },
+            {
+              "//": "tour semantic focus node",
+              "test": "params.tourFocusActive && indexof(params.tourFocus.nodes, datum) > -1",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "tour semantic context node",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none'",
+              "expression": "min(1, 2 * params.unselectedOpacity)"
+            },
+            {
+              "//": "a node of the user's A/B selection stays visible while another group is picked",
+              "test": "params.selectionHaloColors[datum.id] != null",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "default",
+              "test": "params.selectedNodes.nodes.length == 0 && params.hoveredNode.nodes.length == 0",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "hovered",
+              "test": "params.hoveredNode.nodes.length > 0 && params.hoveredNode.nodes[0] == datum",
+              "expression": "min(1, params.nodeOpacityParam * 2)"
+            },
+            {
+              "//": "hovered neighbour",
+              "test": "params.neighbours.nodes.length > 0 && indexof(params.neighbours.nodes, datum) > -1",
+              "expression": "min(1, params.nodeOpacityParam * 2)"
+            },
+            {
+              "//": "selected node",
+              "test": "params.selectedNodes.nodes.length > 0 && indexof(params.selectedNodes.nodes, datum) > -1",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "selected common neighor",
+              "test": "params.selectedCommonNeighbours.nodes.length > 0 && indexof(params.selectedCommonNeighbours.nodes, datum) > -1",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "selected neighbour",
+              "test": "params.selectedNeighbours.nodes.length > 0 && indexof(params.selectedNeighbours.nodes, datum) > -1",
+//              "expression": ".5 + params.unselectedOpacity",
+              "expression": "params.nodeOpacityParam"
+            }
+          ],
+          "expression": "params.unselectedOpacity"
+        },
+        "tooltip": {
+          "expression": "[nodeLabel] + ' (' + datum.degree + (datum.degree == 1 ? ' link)' : ' links)') "
+        }
+      }
+    },
+    {
+      "entries": "network.nodes",
+      "layout": "layout",
+      "overlapRemoval": {
+        "expression": "(params.tourFocusActive && indexof(params.tourEmphasis.nodes, datum) > -1 ? 1 : 0) + datum.degree / (1 + datum.degree)",
+        "overlapDistance": {
+          "parameter": "labelDensityParam"
+        }
+      },
+      "if": "params.showLabels && (!params.tourFocusActive || indexof(params.tourFocus.nodes, datum) > -1)",
+      "mark": {
+        "type": "text",
+        "fill": {
+          "conditions": [
+            {
+              "//": "tour labels stay in text ink; the node beside the label carries its color",
+              "test": "params.tourFocusActive && params.tourNodeColors[datum.id] != null",
+              "value": "#1e293b"
+            }
+          ],
+          "value": "black"
+        },
+        "text": {
+          "expression": "[nodeLabel]"
+        },
+        "fontWeight": 700,
+        "opacity": {
+          "conditions": [
+            {
+              "test": "params.temporalInactiveNodes[datum.id] == true",
+              "value": 0.1
+            },
+            {
+              "//": "tour semantic focus label",
+              "test": "params.tourFocusActive && indexof(params.tourEmphasis.nodes, datum) > -1",
+              "expression": "min(1, params.nodeOpacityParam * 2)"
+            },
+            {
+              "//": "tour semantic focus label",
+              "test": "params.tourFocusActive && indexof(params.tourFocus.nodes, datum) > -1",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "tour semantic context label",
+              "test": "params.tourFocusActive && params.tourLinkMode != 'none'",
+              "expression": "params.unselectedOpacity"
+            },
+            {
+              "//": "a node of the user's A/B selection stays visible while another group is picked",
+              "test": "params.selectionHaloColors[datum.id] != null",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "default",
+              "test": "params.selectedNodes.nodes.length == 0 && params.hoveredNode.nodes.length == 0",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "hovered",
+              "test": "params.hoveredNode.nodes.length > 0 && params.hoveredNode.nodes[0] == datum",
+              "expression": "min(1, params.nodeOpacityParam * 2)"
+            },
+            {
+              "//": "hovered neighbour",
+              "test": "params.neighbours.nodes.length > 0 && indexof(params.neighbours.nodes, datum) > -1",
+              "expression": "min(1, params.nodeOpacityParam * 2)"
+            },
+            {
+              "//": "selected node",
+              "test": "params.selectedNodes.nodes.length > 0 && indexof(params.selectedNodes.nodes, datum) > -1",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "selected common neighor",
+              "test": "params.selectedCommonNeighbours.nodes.length > 0 && indexof(params.selectedCommonNeighbours.nodes, datum) > -1",
+              "expression": "params.nodeOpacityParam"
+            },
+            {
+              "//": "selected neighbour",
+              "test": "params.selectedNeighbours.nodes.length > 0 && indexof(params.selectedNeighbours.nodes, datum) > -1",
+//              "expression": ".5 + params.unselectedOpacity",
+              "expression": "params.nodeOpacityParam"
+            }
+          ],
+          "expression": "params.unselectedOpacity"
+        },
+        "cursor": "none",
+        "dx": {
+          "expression": "params.labelSizeParam"
+        },
+        "dy": 4,
+        "fontSize": {
+          "expression": "params.labelSizeParam"
+        },
+        "stroke": "white",
+        "strokeWidth": 0.5
+      }
+    }
+  ]
+}

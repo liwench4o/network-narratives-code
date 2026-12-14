@@ -1,0 +1,59 @@
+.terminology-fields {
+    display: grid;
+    grid-template-columns: max-content repeat(2, minmax(0, 1fr));
+    gap: 10px 14px;
+    align-items: center;
+}
+
+.terminology-fields label {
+    text-transform: capitalize;
+}
+
+.terminology-fields input::placeholder {
+    color: #64748b;
+}
+
+.terminology-modal .ant-modal-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    row-gap: 8px;
+}
+
+.terminology-modal .ant-modal-footer .ant-btn-link {
+    margin-right: auto;
+    padding-left: 0;
+}
+
+@media (max-width: 480px) {
+    .terminology-modal .ant-modal-body {
+        padding: 16px;
+    }
+
+    .terminology-fields {
+        gap: 8px;
+    }
+}
+
+.terminology-dataset {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.terminology-preview {
+    margin-top: 18px;
+    padding: 12px 16px;
+    background: #f0f7ff;
+    border-left: 3px solid #1890ff;
+    overflow-wrap: anywhere;
+}
+
+.terminology-note {
+    margin-top: 12px;
+    color: #526175;
+    font-size: 13px;
+}

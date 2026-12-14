@@ -1,0 +1,244 @@
+{
+    "schemaVersion": 1,
+    "sources": {
+        "d3-color": "https://github.com/d3/d3-color/pull/100",
+        "three": "https://github.com/mrdoob/three.js/pull/21143"
+    },
+    "packages": {
+        "d3-color@1.4.1": {
+            "packageJsonSha256": "f30acd0250c3e71e78e334914d75ac9b5305ec769183db68ee596fda0ba9e713",
+            "files": [
+                {
+                    "path": "src/color.js",
+                    "beforeSha256": "eb2a63d1568cc377dcd03c3a8f4abe4b9736a3b68597f6cbcdb7cc42292edfc8",
+                    "afterSha256": "749431b4047fb4c4edaba70000ea022e5bfa6090ae103487020e10fa795a3d44",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                },
+                {
+                    "path": "dist/d3-color.js",
+                    "beforeSha256": "eff53c475bf761fac5c04cdd0f866f57b1703cdd36023c01de9e4c2acee43731",
+                    "afterSha256": "c4cfbffe209f1a91ba7b6f42d02a603192bb73762eda0a8c935ffddefd4cd05d",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                },
+                {
+                    "path": "dist/d3-color.min.js",
+                    "beforeSha256": "1de5e997426439029660419892d5ef07cc7a165d50a613a38022f67dc0236711",
+                    "afterSha256": "63776e44a141e51a83264630caf664e8dc126659b10d2da8b479013911871bd6",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        "d3-color@2.0.0": {
+            "packageJsonSha256": "0279fbc87416c2d8662cf9707ea33c55b845f92aa7e951d55eb90c8391690fec",
+            "files": [
+                {
+                    "path": "src/color.js",
+                    "beforeSha256": "eb2a63d1568cc377dcd03c3a8f4abe4b9736a3b68597f6cbcdb7cc42292edfc8",
+                    "afterSha256": "749431b4047fb4c4edaba70000ea022e5bfa6090ae103487020e10fa795a3d44",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                },
+                {
+                    "path": "dist/d3-color.js",
+                    "beforeSha256": "a91d1592b61d03f3325073042fa9b52f550848745da7658097356e75b7609841",
+                    "afterSha256": "eb4de3691a507f37ab1f918b12136140cac5f90c7d7d1cfe9484cf7f60ef297a",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                },
+                {
+                    "path": "dist/d3-color.min.js",
+                    "beforeSha256": "aba01ec127458a16f422fc7d1ff39862b6a4562df6576f3f61a06cc7a5ac3b2e",
+                    "afterSha256": "cadcdbbe073998c93563fb71edbeeb52d9b00e4d288940cf8cb9ef1dca855529",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                }
+            ]
+        },
+        "d3-color@3.1.0": {
+            "packageJsonSha256": "3de1c3c467f09ffc0372c8b765f8981535c22e1d9f944d17a35ee37df1033516",
+            "files": [
+                {
+                    "path": "src/color.js",
+                    "beforeSha256": "9f5c2d380e278f5db98f7a2a9253bfc90313a67ab3f1ea29f80b629306cb2636",
+                    "afterSha256": "9f5c2d380e278f5db98f7a2a9253bfc90313a67ab3f1ea29f80b629306cb2636",
+                    "replacements": []
+                },
+                {
+                    "path": "dist/d3-color.js",
+                    "beforeSha256": "3794cf61e3540fcd2c7fd38c99021fa7e72d8bcd42cad4d7c34e27cb4098d81a",
+                    "afterSha256": "3794cf61e3540fcd2c7fd38c99021fa7e72d8bcd42cad4d7c34e27cb4098d81a",
+                    "replacements": []
+                },
+                {
+                    "path": "dist/d3-color.min.js",
+                    "beforeSha256": "a12639010163230b8c130fbeb92a3a49bb5f6989a566d3664d759522db458489",
+                    "afterSha256": "a12639010163230b8c130fbeb92a3a49bb5f6989a566d3664d759522db458489",
+                    "replacements": []
+                }
+            ]
+        },
+        "three@0.100.0": {
+            "packageJsonSha256": "53408f382287fd24eaea5554cf00d768ef3244c8b8fdd40eadd95678b7bbd128",
+            "files": [
+                {
+                    "path": "src/math/Color.js",
+                    "beforeSha256": "5fe7db20228d85f7cd446e3d225c8677013b6d469d32cc60a3ec31a536562ad8",
+                    "afterSha256": "b0271cbb086230af913d39e01739487db8e36812a5757df6a2d926f282b444e6",
+                    "replacements": [
+                        {
+                            "before": "/^((?:rgb|hsl)a?)\\(\\s*([^\\)]*)\\)/",
+                            "after": "/^((?:rgb|hsl)a?)\\(([^\\)]*)\\)/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        }
+                    ]
+                },
+                {
+                    "path": "build/three.js",
+                    "beforeSha256": "93e5706f93f14fb68b79aca6f165c29d6528d44a51460a3d106141cd30496470",
+                    "afterSha256": "288ab4adfb4cda315ccc75e71082bd590c77765815b1c722a25d746df92cde7a",
+                    "replacements": [
+                        {
+                            "before": "/^((?:rgb|hsl)a?)\\(\\s*([^\\)]*)\\)/",
+                            "after": "/^((?:rgb|hsl)a?)\\(([^\\)]*)\\)/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        }
+                    ]
+                },
+                {
+                    "path": "build/three.module.js",
+                    "beforeSha256": "ed3e736033a7f076515ca228821d6f974bb13f61f992749d420a17183db3759b",
+                    "afterSha256": "d828272ec295fb24958e849cb8b2aba2ec5f4b21c0f699c8bac27b5576b23659",
+                    "replacements": [
+                        {
+                            "before": "/^((?:rgb|hsl)a?)\\(\\s*([^\\)]*)\\)/",
+                            "after": "/^((?:rgb|hsl)a?)\\(([^\\)]*)\\)/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)\\%\\s*,\\s*(\\d+)\\%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        }
+                    ]
+                },
+                {
+                    "path": "build/three.min.js",
+                    "beforeSha256": "96dd1a8d26aecd99d5497dcfdb627043e9228f5e203490c5d446587c4577cc35",
+                    "afterSha256": "08c8cf33daa079aab3af9671d2f16dae9207d817a45c276008f0afe49bc4dcf5",
+                    "replacements": [
+                        {
+                            "before": "/^((?:rgb|hsl)a?)\\(\\s*([^\\)]*)\\)/",
+                            "after": "/^((?:rgb|hsl)a?)\\(([^\\)]*)\\)/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)\\s*,\\s*(\\d+)\\s*,\\s*(\\d+)\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^(\\d+)%\\s*,\\s*(\\d+)%\\s*,\\s*(\\d+)%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*(\\d+)%\\s*,\\s*(\\d+)%\\s*,\\s*(\\d+)%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        },
+                        {
+                            "before": "/^([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)%\\s*,\\s*(\\d+)%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "after": "/^\\s*([0-9]*\\.?[0-9]+)\\s*,\\s*(\\d+)%\\s*,\\s*(\\d+)%\\s*(,\\s*([0-9]*\\.?[0-9]+)\\s*)?$/",
+                            "count": 1
+                        }
+                    ]
+                }
+            ]
+        },
+        "vistorian-core@0.1.5": {
+            "packageJsonSha256": "6f31dc6c9b57f5c0b223d61e22dc165ffbe3e79a59dc48cd485fd5e589b9738b",
+            "files": [
+                {
+                    "path": "lib/vistorian-core.js",
+                    "beforeSha256": "bd39b615526d93db684f1873ed3b9107fb99971450bfeb08727bcd028c6db2f1",
+                    "afterSha256": "754eced2a9a7a8de6a312f5c0092af950a3c1c5106b86ed161fda25192162a69",
+                    "replacements": [
+                        {
+                            "before": "[+-]?\\\\d*\\\\.?\\\\d+",
+                            "after": "[+-]?(?:\\\\d*\\\\.)?\\\\d+",
+                            "count": 2
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

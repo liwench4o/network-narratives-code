@@ -1,0 +1,4 @@
+node_modules/*
+dist/*
+custom.d.ts
+deck.gl.d.ts

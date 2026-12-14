@@ -1,0 +1,728 @@
+.ant-layout {
+    background: #fff;
+}
+
+#layout-sider {
+    height: calc(100vh - 40px);
+    padding: 0.5rem;
+    background: #fff;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+#layout-sider .ant-card-small > .ant-card-head,
+#layout-content .ant-card-small > .ant-card-head {
+    min-height: 24px !important;
+    background-color: #fafafa;
+}
+
+#layout-sider .ant-card-small > .ant-card-head > .ant-card-head-wrapper > .ant-card-head-title,
+#layout-content .ant-card-small > .ant-card-head > .ant-card-head-wrapper > .ant-card-head-title {
+    padding: 1px 0 !important;
+    text-align: center;
+    line-height: 20px;
+}
+
+#layout-content .ant-card-small > .ant-card-body {
+    padding: 0;
+    height: calc(100vh - 40px - 16px - 24px);
+}
+
+#layout-content {
+    min-width: 0;
+}
+
+#layout-content .ant-card-body > .ant-row {
+    flex-direction: column;
+    flex-wrap: nowrap;
+}
+
+#layout-content .ant-card-body > .ant-row > .ant-col:not(#content-canvas) {
+    flex: 0 0 auto;
+}
+
+#layout-content .ant-card-body > .ant-row > .ant-col:last-child {
+    flex: 0 0 auto;
+    height: auto;
+}
+
+/* Fit tour navigation to the canvas instead of overflowing with fixed button widths. */
+#control-button-group > .ant-space {
+    width: 100%;
+    min-width: 0;
+}
+
+#control-button-group .ant-space-horizontal {
+    display: flex;
+    gap: 8px !important;
+}
+
+#control-button-group .ant-space-horizontal > .ant-space-item {
+    flex: 1;
+    min-width: 0;
+}
+
+#control-button-group button {
+    width: 100%;
+    padding-inline: 4px;
+}
+
+#control-button-group .btn-slide:not(:disabled) {
+    color: #fff;
+    background: #1890ff;
+}
+
+#control-button-group .btn-slide:not(:disabled):hover {
+    background: #40a9ff;
+}
+
+#control-button-group button > span:not(.anticon) {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    vertical-align: bottom;
+    max-width: calc(100% - 24px);
+}
+
+.sider-handle {
+    width: 5px !important;
+    right: 4px;
+}
+
+.drawer-handle {
+    left: -5px;
+}
+
+.react-resizable-handle {
+    position: absolute;
+    bottom: 0;
+    z-index: 1;
+    width: 10px;
+    height: 100%;
+    cursor: col-resize;
+    touch-action: none;
+    user-select: none;
+}
+
+.react-resizable-handle:hover {
+    background-color: #f0f0f0;
+}
+
+/* Mapbox logo */
+#map .mapboxgl-ctrl-bottom-left {
+    bottom: -6px;
+    right: 4px;
+    left: unset;
+}
+
+/* Mapbox attribution */
+#map .mapboxgl-ctrl-bottom-right {
+    right: 95px;
+    bottom: 1px;
+}
+
+#map .mapbox-improve-map {
+    display: none;
+}
+
+/* Vistorian */
+#content-canvas {
+    position: relative;
+    flex: 1;
+    min-height: 0;
+    height: auto;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.tour-focus-legend {
+    display: flex;
+    flex: 0 0 auto;
+    flex-wrap: wrap;
+    gap: 2px 16px;
+    align-items: center;
+    margin: 0;
+    padding: 4px 16px;
+    border-top: 1px solid #e5e7eb;
+    color: #475569;
+    font-size: 12px;
+    line-height: 18px;
+    list-style: none;
+}
+
+.tour-focus-legend li {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    max-width: 100%;
+}
+
+.tour-focus-legend li span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.tour-focus-legend i {
+    width: 9px;
+    height: 9px;
+    flex: none;
+    border-radius: 50%;
+}
+
+.tour-focus-legend i.line {
+    width: 14px;
+    height: 3px;
+    border-radius: 2px;
+}
+
+#canvas-utility-controls {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 11;
+    display: flex;
+    gap: 6px;
+    padding: 0;
+    pointer-events: auto;
+}
+
+#canvas-utility-controls .canvas-bookmark-button {
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0 !important;
+    border-radius: 2px;
+    color: #1e293b;
+    background: transparent;
+    box-shadow: none;
+}
+
+#canvas-utility-controls .canvas-bookmark-button:hover,
+#canvas-utility-controls .canvas-bookmark-button:focus-visible {
+    color: #1e293b;
+    background: transparent;
+}
+
+#canvas-utility-controls .canvas-bookmark-button:focus-visible {
+    outline: 2px solid rgba(59, 130, 246, 0.8);
+    outline-offset: 1px;
+}
+
+#canvas-utility-controls .canvas-bookmark-button .anticon,
+#canvas-utility-controls .canvas-bookmark-button svg {
+    color: inherit;
+}
+
+#content-canvas > div > .ant-notification.ant-notification-topLeft {
+    position: absolute !important;
+    inset: 0 !important;
+    z-index: 12;
+    display: flex;
+    width: 100% !important;
+    height: 100% !important;
+    align-items: center;
+    justify-content: center;
+    margin: 0 !important;
+    padding: 0;
+    pointer-events: none;
+}
+
+#content-canvas .walkthrough-start-notice {
+    width: min(400px, calc(100% - 32px)) !important;
+    max-width: calc(100% - 32px);
+    margin: 0;
+    pointer-events: auto;
+}
+
+#content-canvas > div > .ant-notification > div {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+#selection-history {
+    position: absolute;
+    bottom: 13px;
+    left: 14px;
+    z-index: 10;
+    display: flex;
+    max-width: calc(100% - 28px);
+    flex-direction: column;
+    gap: 5px;
+    color: #475569;
+    font-size: 11px;
+    line-height: 18px;
+    pointer-events: none;
+    text-shadow: 0 1px 2px rgba(255, 255, 255, 0.65);
+}
+
+.selection-history-row {
+    display: flex;
+    min-width: 0;
+    align-items: center;
+    gap: 7px;
+    min-height: 20px;
+    white-space: nowrap;
+}
+
+.selection-history-stamp {
+    width: 29px;
+    flex: 0 0 29px;
+    color: #8ea0b5;
+    font-size: 10px;
+    letter-spacing: 0.06em;
+}
+
+.selection-history-type {
+    flex: 0 0 auto;
+    padding: 1px 6px;
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 5px;
+    color: #35536f;
+    background: rgba(59, 130, 246, 0.1);
+    font-size: 10px;
+    line-height: 16px;
+}
+
+.selection-history-type.is-lasso {
+    border-color: rgba(217, 130, 43, 0.24);
+    color: #805620;
+    background: rgba(217, 130, 43, 0.11);
+}
+
+.selection-history-type.is-path {
+    border-color: rgba(124, 58, 237, 0.2);
+    color: #5b3a8e;
+    background: rgba(124, 58, 237, 0.09);
+}
+
+.selection-history-count {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+@media (max-width: 600px) {
+    #canvas-utility-controls {
+        top: 8px;
+        left: 8px;
+    }
+
+    #selection-history {
+        bottom: 10px;
+        left: 10px;
+        max-width: calc(100% - 20px);
+    }
+}
+
+.stats-modal .ant-modal-body {
+    display: flex;
+    flex-direction: column;
+    max-height: min(65vh, calc(100vh - 140px));
+    padding: 16px;
+}
+
+.stats-summary {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) 1.5fr;
+    margin: 0 0 12px;
+    color: #475569;
+    font-size: 12px;
+    text-align: center;
+}
+
+.stats-summary > div + div {
+    border-left: 1px solid #e2e8f0;
+}
+
+.stats-summary dd {
+    margin: 0;
+    color: #1e293b;
+    font-size: 18px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.stats-preview {
+    margin: 0;
+    padding: 12px 16px;
+    overflow: auto;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    color: #1e293b;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 2px;
+    font-size: 13px;
+}
+
+.slide-caption {
+    container: caption / inline-size;
+}
+
+.slide-caption-scroll {
+    height: 6rem; /* Three text-2xl lines in browsers without lh units. */
+    height: 3lh;
+    padding-inline: 1rem;
+    overflow-wrap: anywhere;
+    overscroll-behavior: contain;
+    scrollbar-gutter: stable;
+    scrollbar-width: thin;
+    scrollbar-color: #94a3b8 #f1f5f9;
+}
+
+/* The resizable sidebar can narrow the caption even on a large screen. */
+@container caption (max-width: 40rem) {
+    .slide-caption-scroll {
+        padding-inline: 0.5rem;
+        letter-spacing: -0.02em;
+    }
+}
+
+.stats-preview::-webkit-scrollbar,
+.slide-caption-scroll::-webkit-scrollbar {
+    width: 8px;
+}
+
+.stats-preview::-webkit-scrollbar-track,
+.slide-caption-scroll::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+.stats-preview::-webkit-scrollbar-thumb,
+.slide-caption-scroll::-webkit-scrollbar-thumb {
+    background: #94a3b8;
+    border-radius: 9999px;
+}
+
+.stats-preview:focus-visible,
+.slide-caption-scroll:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: -2px;
+}
+
+#network {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.canvas-path-controls {
+    position: relative;
+    display: flex;
+}
+
+.path-edit-actions {
+    position: absolute;
+    top: 0;
+    right: calc(100% + 4px);
+    display: flex;
+    gap: 4px;
+}
+
+.network-path-controls {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 11;
+    display: flex;
+    flex-direction: column;
+    gap: 1px;
+}
+
+#content-canvas .map-selection-button {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border: 0 !important;
+    border-radius: 3px;
+    color: #fff !important;
+    background: rgba(30, 41, 59, 0.75) !important;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.2);
+}
+
+#content-canvas .map-selection-button:hover,
+#content-canvas .map-selection-button:focus-visible,
+#content-canvas .map-selection-button.is-active {
+    color: #fff !important;
+    background: #1e293b !important;
+}
+
+#content-canvas .map-selection-button:focus-visible {
+    outline: 2px solid rgba(96, 165, 250, 0.9);
+    outline-offset: 1px;
+}
+
+#content-canvas .map-selection-button:disabled {
+    color: rgba(255, 255, 255, 0.65) !important;
+    background: rgba(30, 41, 59, 0.5) !important;
+}
+
+#content-canvas .map-selection-button .anticon,
+#content-canvas .map-selection-button svg {
+    color: #fff;
+    font-size: 18px;
+}
+
+#slide-interaction {
+    position: absolute;
+    inset-inline: 0;
+    top: 50%;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 1rem;
+    transform: translateY(-50%);
+    pointer-events: none;
+}
+
+#slide-interaction button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    border: 0;
+    color: #fff;
+    background: rgba(30, 41, 59, 0.75);
+    pointer-events: auto;
+}
+
+#slide-interaction button:hover,
+#slide-interaction button:focus-visible {
+    background: #1e293b;
+}
+
+#network .vistorian-ui-panel {
+    top: 12px !important;
+    right: 56px !important;
+    z-index: 6 !important;
+}
+
+/* Keep the embedded Vistorian controls compact without changing its parameter semantics. */
+#network .vistorian-controls {
+    box-sizing: border-box;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: flex-start;
+    gap: 1px 6px;
+    width: 100%;
+    padding: 3px 6px 1px 56px;
+    font-size: 9px;
+    line-height: 14px;
+}
+
+/* Keep the sliders clear of the selection column (16px inset + 32px button + 8px gap). */
+#content-canvas:has(.network-path-controls) .vistorian-controls {
+    padding-right: 56px;
+}
+
+#content-canvas:has(.network-path-controls .path-edit-actions) .vistorian-controls {
+    padding-right: 128px;
+}
+
+#network .vistorian-controls > label {
+    flex: 0 1 auto;
+    min-height: 16px;
+    box-sizing: border-box;
+    margin-right: 0 !important;
+    gap: 3px;
+    white-space: nowrap;
+}
+
+#network .vistorian-controls > label > span:first-child {
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 600 !important;
+}
+
+#network .vistorian-controls input[type='range'] {
+    width: 42px;
+    height: 11px;
+    margin: 0;
+}
+
+#network .vistorian-controls > label > span:last-child {
+    min-width: 18px;
+    color: #555;
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+#network .vistorian-controls > svg {
+    flex: 1 0 100%;
+    display: block;
+    width: 100% !important;
+    height: auto;
+}
+
+/* One right-aligned legend stack; expanding a filter grows toward the graph. */
+#network .vistorian-ui-panel {
+    width: 140px;
+    max-width: calc(100% - 64px);
+    background: transparent !important;
+}
+
+#network .vistorian-ui-panel.vistorian-panel-expanded {
+    width: 168px;
+}
+
+#network .vistorian-ui-panel > div {
+    box-sizing: border-box;
+    width: 100% !important;
+    opacity: 1 !important;
+    font-size: 11px !important;
+    color: #475569 !important;
+    border-radius: 5px !important;
+    background: rgba(255, 255, 255, 0.96) !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06) !important;
+}
+
+#network .vistorian-link-type-legend {
+    padding: 0 !important;
+    overflow: hidden;
+}
+
+#network .vistorian-legend-heading {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    width: 100%;
+    min-height: 28px;
+    padding: 4px 8px;
+    border: 0;
+    color: #334155;
+    background: transparent;
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+}
+
+#network .vistorian-legend-count {
+    margin-left: auto;
+    padding: 0 4px;
+    border-radius: 3px;
+    font-size: 10px;
+    line-height: 16px;
+    color: #64748b;
+    background: #f1f5f9;
+    font-variant-numeric: tabular-nums;
+}
+
+#network .is-filtered .vistorian-legend-count {
+    color: #2563a6;
+    background: #eaf3fc;
+}
+
+#network .vistorian-legend-chevron {
+    color: #94a3b8;
+    transition: transform 120ms ease;
+}
+
+#network [aria-expanded='true'] .vistorian-legend-chevron {
+    transform: rotate(180deg);
+}
+
+#network .vistorian-legend-body {
+    padding: 0 7px 5px;
+    border-top: 1px solid #f1f5f9;
+    transition: none !important;
+}
+
+#network .vistorian-legend-actions {
+    display: flex;
+    justify-content: space-between;
+    padding: 5px 1px 3px;
+}
+
+#network .vistorian-legend-actions[hidden] {
+    display: none;
+}
+
+#network .vistorian-legend-actions button {
+    border: 0;
+    border-radius: 3px;
+    padding: 1px 5px;
+    background: transparent;
+    color: #64748b;
+    font: inherit;
+    cursor: pointer;
+}
+
+#network .vistorian-legend-actions button[aria-pressed='true'] {
+    color: #2563a6;
+    background: #eaf3fc;
+}
+
+#network .vistorian-legend-actions button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
+
+#network .vistorian-legend-heading:focus-visible,
+#network .vistorian-legend-actions button:focus-visible {
+    outline: 1px solid #3575b1;
+    outline-offset: -2px;
+}
+
+#network .vistorian-legend-body > svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+#network .vistorian-legend-row {
+    cursor: pointer;
+    outline: none;
+}
+
+#network .vistorian-legend-row > rect {
+    fill: transparent;
+}
+
+#network .vistorian-legend-row > text {
+    fill: #334155;
+    font-size: 11px;
+}
+
+#network .vistorian-legend-row.is-muted > line,
+#network .vistorian-legend-row.is-muted > text {
+    opacity: 0.45;
+}
+
+#network .vistorian-legend-row.is-selected > rect {
+    fill: #eef5fc;
+}
+
+#network .vistorian-legend-row:hover > rect {
+    fill: #f1f5f9;
+}
+
+#network .vistorian-legend-row:focus-visible > rect {
+    stroke: #3575b1;
+    stroke-width: 1px;
+}
+
+#network .vistorian-legend-row .vistorian-legend-check {
+    visibility: hidden;
+    fill: #3575b1;
+}
+
+#network .vistorian-legend-row.is-selected .vistorian-legend-check {
+    visibility: visible;
+}
+
+#network .vistorian-legend-row[aria-disabled='true'] {
+    cursor: default;
+}
+
+#network .vistorian-legend-hint {
+    margin: 4px 1px 0;
+    color: #94a3b8;
+    font-size: 9px;
+    line-height: 14px;
+}

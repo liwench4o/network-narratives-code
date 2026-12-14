@@ -1,0 +1,184 @@
+{
+    "name": "possible-paths-between-two-nodes",
+    "title": "Possible Paths",
+    "abstract": "Find the shortest routes by hop count and compare up to three other routes between the selected nodes.",
+    "walkthrough": "walkthrough",
+    "walkthroughType": "two-nodes",
+    "children": [
+        {
+            "name": "endpoints",
+            "title": "The Two Nodes",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": [
+                    "two-nodes-comparison/connectivity",
+                    "two-nodes-comparison/common-neighbors"
+                ],
+                "allow": [
+                    "node-a-in-out-balance",
+                    "node-b-in-out-balance",
+                    "common-neighbors"
+                ],
+                "groups": [
+                    [
+                        "node-a-in-out-balance",
+                        "node-b-in-out-balance"
+                    ]
+                ],
+                "exclude": [
+                    "node-distance",
+                    "node-a-degree",
+                    "node-b-degree",
+                    "node-a-ranking",
+                    "node-b-ranking"
+                ]
+            },
+            "children": [
+                {
+                    "name": "node-a-summary",
+                    "title": "Source",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "statistics",
+                        "nodes",
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "node-b-summary",
+                    "title": "Target",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "statistics",
+                        "nodes",
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "shortest-paths",
+            "title": "Shortest Paths",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "direct-connection",
+                    "title": "Direct connection",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "links"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "shortest-path-count",
+                    "title": "Equal-hop shortest paths",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "statistics"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "shortest-path-summary",
+                    "title": "A shortest path",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "links"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "alternative-paths",
+            "title": "Alternative Paths",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "alternative-path-1",
+                    "title": "Alternative 1",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ],
+                    "moreAbout": [
+                        "alternative-path-2",
+                        "alternative-path-3"
+                    ]
+                }
+            ]
+        }
+    ]
+}

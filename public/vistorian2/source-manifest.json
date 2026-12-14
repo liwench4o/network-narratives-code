@@ -1,0 +1,33 @@
+{
+    "schemaVersion": 1,
+    "upstreamBaseline": {
+        "repository": "https://github.com/vistorian/vistorian",
+        "commit": "e1ca46d7ab90144c7f9fe3b7b96ed929c22bc124",
+        "recordedCommitDate": "2025-08-01",
+        "recordedCommitSubject": "wafflenode update",
+        "recordedRuntimeSha256": "c4aa6b5bf29b4eefd99610dd66d8208387c95c2478f98280a65715a4cc57f91c",
+        "recordedTemplateSha256": null,
+        "evidence": "Previously recorded public/vistorian2/PROVENANCE.md; not independently reverified against upstream during this remediation. No upstream template checksum was recorded."
+    },
+    "localSnapshot": {
+        "recordedOn": "2026-12-13",
+        "relationshipToUpstream": "The current viewer and node-link template are repository-local files with project-specific modifications. This manifest records the observed local snapshot; it does not assert upstream byte equivalence or enumerate the complete modification history.",
+        "generationClaim": "These existing source artifacts were inspected and checksummed; this provenance work did not generate them from the historical upstream revision."
+    },
+    "assets": [
+        {
+            "id": "viewer",
+            "sourcePath": "public/vistorian2/lib/netpanorama-template-viewer/index.js",
+            "outputPath": "vistorian2/lib/netpanorama-template-viewer/index.js",
+            "bytes": 5164523,
+            "sha256": "255653398719e8e2b45f13f163c59c3747d2ef92b2620dee44bb9156c991340f"
+        },
+        {
+            "id": "template",
+            "sourcePath": "public/vistorian2/templates/nodelink.json",
+            "outputPath": "vistorian2/templates/nodelink.json",
+            "bytes": 24762,
+            "sha256": "4798346f7329e3b9d1137be1f629615d06568e380b2e0dcb481bc0fc1c7a254f"
+        }
+    ]
+}

@@ -1,0 +1,196 @@
+{
+    "name": "two-nodes-comparison",
+    "title": "Compare Two Nodes",
+    "abstract": "Compare how two nodes connect to each other, how they rank in the network and which neighbors they share.",
+    "walkthrough": "walkthrough",
+    "walkthroughType": "two-nodes",
+    "children": [
+        {
+            "name": "connection",
+            "title": "Connection",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": [
+                    "possible-paths-between-two-nodes/shortest-paths"
+                ],
+                "allow": [
+                    "shortest-path-count"
+                ],
+                "exclude": [
+                    "node-distance",
+                    "node-a-ranking",
+                    "node-b-ranking"
+                ]
+            },
+            "children": [
+                {
+                    "name": "direct-connection",
+                    "title": "Direct connection",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "links"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "shortest-path-summary",
+                    "title": "Shortest path",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "links"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ],
+                    "moreAbout": [
+                        "shortest-path-minimum-weight"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "connectivity",
+            "title": "Connectivity",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "node-a-degree",
+                    "title": "Degree and rank of A",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "nodes",
+                        "statistics"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "node-b-degree",
+                    "title": "Degree and rank of B",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "nodes",
+                        "statistics"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree"
+                    ]
+                },
+                {
+                    "name": "node-a-in-out-balance",
+                    "title": "Incoming and outgoing links of A",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "links"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "directed-links"
+                    ]
+                },
+                {
+                    "name": "node-b-in-out-balance",
+                    "title": "Incoming and outgoing links of B",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "links"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "nodes",
+                        "links",
+                        "degree",
+                        "directed-links"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "common-neighbors",
+            "title": "Common Neighbors",
+            "walkthrough": "section",
+            "sectionType": "statistics",
+            "moreAbout": {
+                "sources": []
+            },
+            "children": [
+                {
+                    "name": "common-neighbors",
+                    "title": "Shared neighbors",
+                    "walkthrough": "slide",
+                    "scope": "two-nodes",
+                    "linkType": "both",
+                    "weightType": "both",
+                    "topic": [
+                        "connectivity",
+                        "node-neighbors"
+                    ],
+                    "text": "",
+                    "extensible": false,
+                    "extension": null,
+                    "requires": [
+                        "links",
+                        "degree"
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+name: Production verification
+
+on:
+    push:
+    pull_request:
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+jobs:
+    production:
+        runs-on: ubuntu-latest
+        timeout-minutes: 20
+        strategy:
+            fail-fast: false
+            matrix:
+                include:
+                    - mount: root
+                      base: /
+                    - mount: subdirectory
+                      base: /network-narratives/
+        env:
+            APP_BASE_PATH: ${{ matrix.base }}
+            ASSET_PATH: ${{ matrix.base }}
+        steps:
+            - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  persist-credentials: false
+            - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+              with:
+                  node-version-file: .nvmrc
+                  cache: npm
+            - run: npm install --global npm@11.21.1
+            - run: npm ci
+            - run: npm run check:release
+              env:
+                  RELEASE_REPORT_PATH: release-report.json
+                  MAPBOX_TOKEN: ${{ github.event_name != 'pull_request' && secrets.MAPBOX_TOKEN || '' }}
+                  MAPBOX_STYLE: ${{ vars.MAPBOX_STYLE }}
+            - name: Check dependency advisory changes
+              # Existing advisories are recorded in scripts/audit-baseline.json.
+              # Expired reviews, new advisories, severity increases, critical findings and audit errors fail CI.
+              run: node scripts/audit-gate.mjs > npm-audit.json
+            - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+              with:
+                  name: production-${{ matrix.mount }}
+                  path: |
+                      dist/
+                      release-report.json
+                      npm-audit.json
+                  if-no-files-found: error
